@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 307 | 298 | 9 | 117 | 152 | 29 | 2026-11-27 |
+| 308 | 299 | 9 | 117 | 153 | 29 | 2026-11-30 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 141 | 135 | 6 | 41 | 82 | 18 |
+| [Array](Array/README.md) | 142 | 136 | 6 | 41 | 83 | 18 |
 | [Database](Database/README.md) | 51 | 51 | 0 | 33 | 17 | 1 |
 | [Hash Table](Hash-Table/README.md) | 21 | 21 | 0 | 8 | 9 | 4 |
 | [Tree](Tree/README.md) | 19 | 19 | 0 | 6 | 13 | 0 |
@@ -45,6 +45,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-11-30 | [1357. Apply Discount Every n Orders](Array/1357-apply-discount-every-n-orders/README.md) | Accepted | cpp |
+| 2026-11-30 | [1357. Apply Discount Every n Orders](Array/1357-apply-discount-every-n-orders/README.md) | Wrong Answer | cpp |
 | 2026-11-27 | [3946. Maximum Number of Items From Sale I](Array/3946-maximum-number-of-items-from-sale-i/README.md) | Accepted | cpp |
 | 2026-11-25 | [3934. Smallest Unique Subarray](Array/3934-smallest-unique-subarray/README.md) | Accepted | cpp |
 | 2026-11-24 | [3411. Maximum Subarray With Equal Products](Array/3411-maximum-subarray-with-equal-products/README.md) | Accepted | python3 |
@@ -58,14 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-18 | [773. Sliding Puzzle](Array/0773-sliding-puzzle/README.md) | Accepted | python |
 | 2026-11-18 | [2914. Minimum Number of Changes to Make Binary String Beautiful](String/2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) | Accepted | cpp |
 | 2026-11-18 | [2914. Minimum Number of Changes to Make Binary String Beautiful](String/2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) | Wrong Answer | cpp |
-| 2026-11-17 | [1189. Maximum Number of Balloons](Hash-Table/1189-maximum-number-of-balloons/README.md) | Accepted | python |
-| 2026-11-16 | [2243. Calculate Digit Sum of a String](String/2243-calculate-digit-sum-of-a-string/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-11 | 58 | 83 |
+| 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
 | 2026-08 | 27 | 50 |
@@ -294,6 +294,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1327 | [List the Products Ordered in a Period](Database/1327-list-the-products-ordered-in-a-period/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-05 | 2026-11-05 |
 | 1341 | [Movie Rating](Database/1341-movie-rating/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-11-03 | 2026-11-03 |
 | 1352 | [Product of the Last K Numbers](Array/1352-product-of-the-last-k-numbers/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-11-23 | 2026-11-23 |
+| 1357 | [Apply Discount Every n Orders](Array/1357-apply-discount-every-n-orders/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-11-30 | 2026-11-30 |
 | 1358 | [Number of Substrings Containing All Three Characters](Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-09-13 | 2026-09-13 |
 | 1373 | [Maximum Sum BST in Binary Tree](Dynamic-Programming/1373-maximum-sum-bst-in-binary-tree/README.md) | [Dynamic Programming](Dynamic-Programming/README.md) | Hard | Solved | 1 | 2026-06-13 | 2026-06-13 |
 | 1378 | [Replace Employee ID With The Unique Identifier](Database/1378-replace-employee-id-with-the-unique-identifier/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-27 | 2026-10-27 |

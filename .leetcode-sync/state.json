@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2204696259,
+  "synced_through": 2206677739,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -5735,6 +5735,25 @@
       },
       "submissions": [
         {"id":2204696259,"status":"Accepted","lang":"cpp","timestamp":1795799595,"runtime":"30 ms","memory":"39 MB"}
+      ]
+    },
+    "apply-discount-every-n-orders": {
+      "id": "1357",
+      "title": "Apply Discount Every n Orders",
+      "slug": "apply-discount-every-n-orders",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Design"],
+      "topic": "Array",
+      "dir": "Array/1357-apply-discount-every-n-orders",
+      "first_attempt_at": 1796062515,
+      "last_attempt_at": 1796062702,
+      "solved_at": 1796062702,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2206677739,"status":"Accepted","lang":"cpp","timestamp":1796062702,"runtime":"10 ms","memory":"131.9 MB"}
+      },
+      "submissions": [
+        {"id":2206675602,"status":"Wrong Answer","lang":"cpp","timestamp":1796062515,"runtime":null,"memory":null},
+        {"id":2206677739,"status":"Accepted","lang":"cpp","timestamp":1796062702,"runtime":"10 ms","memory":"131.9 MB"}
       ]
     }
   }
