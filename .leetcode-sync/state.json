@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2206677739,
+  "synced_through": 2207071421,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -5754,6 +5754,24 @@
       "submissions": [
         {"id":2206675602,"status":"Wrong Answer","lang":"cpp","timestamp":1796062515,"runtime":null,"memory":null},
         {"id":2206677739,"status":"Accepted","lang":"cpp","timestamp":1796062702,"runtime":"10 ms","memory":"131.9 MB"}
+      ]
+    },
+    "ugly-number-iii": {
+      "id": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "difficulty": "Medium",
+      "tags": ["Math","Binary Search","Combinatorics","Number Theory","Least Common Multiple","Euclidean Algorithm","Greatest Common Divisor","Inclusion-Exclusion Principle"],
+      "topic": "Math",
+      "dir": "Math/1201-ugly-number-iii",
+      "first_attempt_at": 1796118098,
+      "last_attempt_at": 1796118098,
+      "solved_at": 1796118098,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2207071421,"status":"Accepted","lang":"cpp","timestamp":1796118098,"runtime":"0 ms","memory":"7.9 MB"}
+      },
+      "submissions": [
+        {"id":2207071421,"status":"Accepted","lang":"cpp","timestamp":1796118098,"runtime":"0 ms","memory":"7.9 MB"}
       ]
     }
   }
