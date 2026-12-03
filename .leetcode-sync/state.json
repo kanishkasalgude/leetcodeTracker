@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2207071421,
+  "synced_through": 2207670649,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -5772,6 +5772,24 @@
       },
       "submissions": [
         {"id":2207071421,"status":"Accepted","lang":"cpp","timestamp":1796118098,"runtime":"0 ms","memory":"7.9 MB"}
+      ]
+    },
+    "smallest-string-with-swaps": {
+      "id": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","String","Depth-First Search","Breadth-First Search","Union-Find","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1202-smallest-string-with-swaps",
+      "first_attempt_at": 1796191299,
+      "last_attempt_at": 1796191299,
+      "solved_at": 1796191299,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2207670649,"status":"Accepted","lang":"cpp","timestamp":1796191299,"runtime":"23 ms","memory":"52.5 MB"}
+      },
+      "submissions": [
+        {"id":2207670649,"status":"Accepted","lang":"cpp","timestamp":1796191299,"runtime":"23 ms","memory":"52.5 MB"}
       ]
     }
   }

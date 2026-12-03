@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 142 | 136 | 6 | 41 | 83 | 18 |
+| 143 | 137 | 6 | 41 | 84 | 18 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -88,6 +88,7 @@
 | 1011 | [Capacity To Ship Packages Within D Days](../Array/1011-capacity-to-ship-packages-within-d-days/README.md) | Medium | Solved | 1 | cpp | 2026-03-22 |
 | 1020 | [Number of Enclaves](../Array/1020-number-of-enclaves/README.md) | Medium | Solved | 1 | cpp | 2026-08-23 |
 | 1091 | [Shortest Path in Binary Matrix](../Array/1091-shortest-path-in-binary-matrix/README.md) | Medium | Solved | 3 | cpp, python | 2026-09-07 |
+| 1202 | [Smallest String With Swaps](../Array/1202-smallest-string-with-swaps/README.md) | Medium | Solved | 1 | cpp | 2026-12-02 |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Medium | Solved | 1 | cpp | 2026-09-13 |
 | 1267 | [Count Servers that Communicate](../Array/1267-count-servers-that-communicate/README.md) | Medium | Solved | 1 | cpp | 2026-11-08 |
 | 1283 | [Find the Smallest Divisor Given a Threshold](../Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | Medium | Solved | 1 | cpp | 2026-03-21 |

@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 309 | 300 | 9 | 117 | 154 | 29 | 2026-12-01 |
+| 310 | 301 | 9 | 117 | 155 | 29 | 2026-12-02 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 142 | 136 | 6 | 41 | 83 | 18 |
+| [Array](Array/README.md) | 143 | 137 | 6 | 41 | 84 | 18 |
 | [Database](Database/README.md) | 51 | 51 | 0 | 33 | 17 | 1 |
 | [Hash Table](Hash-Table/README.md) | 21 | 21 | 0 | 8 | 9 | 4 |
 | [Tree](Tree/README.md) | 19 | 19 | 0 | 6 | 13 | 0 |
@@ -45,6 +45,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-02 | [1202. Smallest String With Swaps](Array/1202-smallest-string-with-swaps/README.md) | Accepted | cpp |
 | 2026-12-01 | [1201. Ugly Number III](Math/1201-ugly-number-iii/README.md) | Accepted | cpp |
 | 2026-11-30 | [1357. Apply Discount Every n Orders](Array/1357-apply-discount-every-n-orders/README.md) | Accepted | cpp |
 | 2026-11-30 | [1357. Apply Discount Every n Orders](Array/1357-apply-discount-every-n-orders/README.md) | Wrong Answer | cpp |
@@ -59,13 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-20 | [3041. Maximize Consecutive Elements in an Array After Modification](Array/3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) | Accepted | python |
 | 2026-11-19 | [2567. Minimum Score by Changing Two Elements](Array/2567-minimum-score-by-changing-two-elements/README.md) | Accepted | python |
 | 2026-11-18 | [773. Sliding Puzzle](Array/0773-sliding-puzzle/README.md) | Accepted | python |
-| 2026-11-18 | [2914. Minimum Number of Changes to Make Binary String Beautiful](String/2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 1 | 1 |
+| 2026-12 | 2 | 2 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -285,6 +285,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1189 | [Maximum Number of Balloons](Hash-Table/1189-maximum-number-of-balloons/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-11-17 | 2026-11-17 |
 | 1193 | [Monthly Transactions I](Database/1193-monthly-transactions-i/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-10-28 | 2026-10-28 |
 | 1201 | [Ugly Number III](Math/1201-ugly-number-iii/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-12-01 | 2026-12-01 |
+| 1202 | [Smallest String With Swaps](Array/1202-smallest-string-with-swaps/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-02 | 2026-12-02 |
 | 1204 | [Last Person to Fit in the Bus](Database/1204-last-person-to-fit-in-the-bus/README.md) | [Database](Database/README.md) | Medium | Solved | 2 | 2026-11-02 | 2026-11-02 |
 | 1211 | [Queries Quality and Percentage](Database/1211-queries-quality-and-percentage/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-26 | 2026-10-26 |
 | 1248 | [Count Number of Nice Subarrays](Array/1248-count-number-of-nice-subarrays/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-09-13 | 2026-09-13 |

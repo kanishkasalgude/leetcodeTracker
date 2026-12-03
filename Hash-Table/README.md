@@ -50,6 +50,7 @@ Filed under their main topic, but they use this one too.
 | 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Array | Medium | Solved |
 | 904 | [Fruit Into Baskets](../Array/0904-fruit-into-baskets/README.md) | Array | Medium | Solved |
 | 930 | [Binary Subarrays With Sum](../Array/0930-binary-subarrays-with-sum/README.md) | Array | Medium | Solved |
+| 1202 | [Smallest String With Swaps](../Array/1202-smallest-string-with-swaps/README.md) | Array | Medium | Solved |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
 | 1357 | [Apply Discount Every n Orders](../Array/1357-apply-discount-every-n-orders/README.md) | Array | Medium | Solved |
 | 1512 | [Number of Good Pairs](../Array/1512-number-of-good-pairs/README.md) | Array | Easy | Solved |
