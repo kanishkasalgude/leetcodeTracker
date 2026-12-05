@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2207670649,
+  "synced_through": 2209166484,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -5790,6 +5790,25 @@
       },
       "submissions": [
         {"id":2207670649,"status":"Accepted","lang":"cpp","timestamp":1796191299,"runtime":"23 ms","memory":"52.5 MB"}
+      ]
+    },
+    "first-matching-character-from-both-ends": {
+      "id": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/3884-first-matching-character-from-both-ends",
+      "first_attempt_at": 1796369210,
+      "last_attempt_at": 1796369232,
+      "solved_at": 1796369232,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2209166484,"status":"Accepted","lang":"cpp","timestamp":1796369232,"runtime":"1 ms","memory":"8.8 MB"}
+      },
+      "submissions": [
+        {"id":2209166266,"status":"Wrong Answer","lang":"cpp","timestamp":1796369210,"runtime":null,"memory":null},
+        {"id":2209166484,"status":"Accepted","lang":"cpp","timestamp":1796369232,"runtime":"1 ms","memory":"8.8 MB"}
       ]
     }
   }

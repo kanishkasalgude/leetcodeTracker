@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 310 | 301 | 9 | 117 | 155 | 29 | 2026-12-02 |
+| 311 | 302 | 9 | 118 | 155 | 29 | 2026-12-04 |
 
 ## Topics
 
@@ -18,8 +18,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | [Math](Math/README.md) | 16 | 14 | 2 | 8 | 8 | 0 |
 | [Linked List](Linked-List/README.md) | 12 | 12 | 0 | 3 | 8 | 1 |
 | [Stack](Stack/README.md) | 8 | 8 | 0 | 5 | 3 | 0 |
+| [Two Pointers](Two-Pointers/README.md) | 7 | 6 | 1 | 4 | 2 | 1 |
 | [Depth-First Search](Depth-First-Search/README.md) | 6 | 6 | 0 | 0 | 6 | 0 |
-| [Two Pointers](Two-Pointers/README.md) | 6 | 5 | 1 | 3 | 2 | 1 |
 | [Shell](Shell/README.md) | 4 | 4 | 0 | 2 | 2 | 0 |
 | [Dynamic Programming](Dynamic-Programming/README.md) | 2 | 2 | 0 | 0 | 0 | 2 |
 | [Binary Search](Binary-Search/README.md) | 1 | 1 | 0 | 0 | 1 | 0 |
@@ -45,6 +45,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-04 | [3884. First Matching Character From Both Ends](Two-Pointers/3884-first-matching-character-from-both-ends/README.md) | Accepted | cpp |
+| 2026-12-04 | [3884. First Matching Character From Both Ends](Two-Pointers/3884-first-matching-character-from-both-ends/README.md) | Wrong Answer | cpp |
 | 2026-12-02 | [1202. Smallest String With Swaps](Array/1202-smallest-string-with-swaps/README.md) | Accepted | cpp |
 | 2026-12-01 | [1201. Ugly Number III](Math/1201-ugly-number-iii/README.md) | Accepted | cpp |
 | 2026-11-30 | [1357. Apply Discount Every n Orders](Array/1357-apply-discount-every-n-orders/README.md) | Accepted | cpp |
@@ -58,14 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-22 | [2124. Check if All A's Appears Before All B's](String/2124-check-if-all-as-appears-before-all-bs/README.md) | Accepted | cpp |
 | 2026-11-21 | [3331. Find Subtree Sizes After Changes](Array/3331-find-subtree-sizes-after-changes/README.md) | Accepted | cpp |
 | 2026-11-20 | [3041. Maximize Consecutive Elements in an Array After Modification](Array/3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) | Accepted | python |
-| 2026-11-19 | [2567. Minimum Score by Changing Two Elements](Array/2567-minimum-score-by-changing-two-elements/README.md) | Accepted | python |
-| 2026-11-18 | [773. Sliding Puzzle](Array/0773-sliding-puzzle/README.md) | Accepted | python |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 2 | 2 |
+| 2026-12 | 3 | 4 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -380,6 +380,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3871 | [Count Commas in Range II](Math/3871-count-commas-in-range-ii/README.md) | [Math](Math/README.md) | Medium | Solved | 2 | 2026-09-09 | 2026-09-09 |
 | 3875 | [Construct Uniform Parity Array I](Array/3875-construct-uniform-parity-array-i/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-09-02 | 2026-09-02 |
 | 3876 | [Construct Uniform Parity Array II](Array/3876-construct-uniform-parity-array-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-09-03 | 2026-09-03 |
+| 3884 | [First Matching Character From Both Ends](Two-Pointers/3884-first-matching-character-from-both-ends/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 2 | 2026-12-04 | 2026-12-04 |
 | 3886 | [Sum of Sortable Integers](Array/3886-sum-of-sortable-integers/README.md) | [Array](Array/README.md) | Hard | Attempted | 1 | 2026-10-20 | - |
 | 3903 | [Smallest Stable Index I](Array/3903-smallest-stable-index-i/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-09-04 | 2026-09-04 |
 | 3904 | [Smallest Stable Index II](Array/3904-smallest-stable-index-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-09-05 | 2026-09-05 |
