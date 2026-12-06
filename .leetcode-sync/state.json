@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2209166484,
+  "synced_through": 2210807603,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -5809,6 +5809,42 @@
       "submissions": [
         {"id":2209166266,"status":"Wrong Answer","lang":"cpp","timestamp":1796369210,"runtime":null,"memory":null},
         {"id":2209166484,"status":"Accepted","lang":"cpp","timestamp":1796369232,"runtime":"1 ms","memory":"8.8 MB"}
+      ]
+    },
+    "resulting-string-after-adjacent-removals": {
+      "id": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Simulation"],
+      "topic": "String",
+      "dir": "String/3561-resulting-string-after-adjacent-removals",
+      "first_attempt_at": 1796475929,
+      "last_attempt_at": 1796475929,
+      "solved_at": 1796475929,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2209988127,"status":"Accepted","lang":"cpp","timestamp":1796475929,"runtime":"64 ms","memory":"54.9 MB"}
+      },
+      "submissions": [
+        {"id":2209988127,"status":"Accepted","lang":"cpp","timestamp":1796475929,"runtime":"64 ms","memory":"54.9 MB"}
+      ]
+    },
+    "valid-arrangement-of-pairs": {
+      "id": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "tags": ["Array","Depth-First Search","Graph Theory","Eulerian Circuit","Eulerian Path","Semi-Eulerian Graph"],
+      "topic": "Array",
+      "dir": "Array/2097-valid-arrangement-of-pairs",
+      "first_attempt_at": 1796565190,
+      "last_attempt_at": 1796565190,
+      "solved_at": 1796565190,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2210807603,"status":"Accepted","lang":"cpp","timestamp":1796565190,"runtime":"498 ms","memory":"311.7 MB"}
+      },
+      "submissions": [
+        {"id":2210807603,"status":"Accepted","lang":"cpp","timestamp":1796565190,"runtime":"498 ms","memory":"311.7 MB"}
       ]
     }
   }

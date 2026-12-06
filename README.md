@@ -4,17 +4,17 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 311 | 302 | 9 | 118 | 155 | 29 | 2026-12-04 |
+| 313 | 304 | 9 | 118 | 156 | 30 | 2026-12-06 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 143 | 137 | 6 | 41 | 84 | 18 |
+| [Array](Array/README.md) | 144 | 138 | 6 | 41 | 84 | 19 |
 | [Database](Database/README.md) | 51 | 51 | 0 | 33 | 17 | 1 |
 | [Hash Table](Hash-Table/README.md) | 21 | 21 | 0 | 8 | 9 | 4 |
+| [String](String/README.md) | 19 | 19 | 0 | 7 | 8 | 4 |
 | [Tree](Tree/README.md) | 19 | 19 | 0 | 6 | 13 | 0 |
-| [String](String/README.md) | 18 | 18 | 0 | 7 | 7 | 4 |
 | [Math](Math/README.md) | 16 | 14 | 2 | 8 | 8 | 0 |
 | [Linked List](Linked-List/README.md) | 12 | 12 | 0 | 3 | 8 | 1 |
 | [Stack](Stack/README.md) | 8 | 8 | 0 | 5 | 3 | 0 |
@@ -45,6 +45,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-06 | [2097. Valid Arrangement of Pairs](Array/2097-valid-arrangement-of-pairs/README.md) | Accepted | cpp |
+| 2026-12-05 | [3561. Resulting String After Adjacent Removals](String/3561-resulting-string-after-adjacent-removals/README.md) | Accepted | cpp |
 | 2026-12-04 | [3884. First Matching Character From Both Ends](Two-Pointers/3884-first-matching-character-from-both-ends/README.md) | Accepted | cpp |
 | 2026-12-04 | [3884. First Matching Character From Both Ends](Two-Pointers/3884-first-matching-character-from-both-ends/README.md) | Wrong Answer | cpp |
 | 2026-12-02 | [1202. Smallest String With Swaps](Array/1202-smallest-string-with-swaps/README.md) | Accepted | cpp |
@@ -58,14 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-22 | [1967. Number of Strings That Appear as Substrings in Word](Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Accepted | cpp |
 | 2026-11-22 | [1967. Number of Strings That Appear as Substrings in Word](Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Runtime Error | cpp |
 | 2026-11-22 | [2124. Check if All A's Appears Before All B's](String/2124-check-if-all-as-appears-before-all-bs/README.md) | Accepted | cpp |
-| 2026-11-21 | [3331. Find Subtree Sizes After Changes](Array/3331-find-subtree-sizes-after-changes/README.md) | Accepted | cpp |
-| 2026-11-20 | [3041. Maximize Consecutive Elements in an Array After Modification](Array/3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) | Accepted | python |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 3 | 4 |
+| 2026-12 | 5 | 6 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -343,6 +343,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1978 | [Employees Whose Manager Left the Company](Database/1978-employees-whose-manager-left-the-company/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-02 | 2026-11-02 |
 | 2089 | [Find Target Indices After Sorting Array](Array/2089-find-target-indices-after-sorting-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-10-19 | 2026-10-19 |
 | 2095 | [Delete the Middle Node of a Linked List](Linked-List/2095-delete-the-middle-node-of-a-linked-list/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 2 | 2025-08-18 | 2025-08-18 |
+| 2097 | [Valid Arrangement of Pairs](Array/2097-valid-arrangement-of-pairs/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-12-06 | 2026-12-06 |
 | 2104 | [Sum of Subarray Ranges](Array/2104-sum-of-subarray-ranges/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-27 | 2026-07-27 |
 | 2124 | [Check if All A's Appears Before All B's](String/2124-check-if-all-as-appears-before-all-bs/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-11-22 | 2026-11-22 |
 | 2149 | [Rearrange Array Elements by Sign](Array/2149-rearrange-array-elements-by-sign/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-10-12 | 2025-10-12 |
@@ -367,6 +368,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3411 | [Maximum Subarray With Equal Products](Array/3411-maximum-subarray-with-equal-products/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-11-24 | 2026-11-24 |
 | 3483 | [Unique 3-Digit Even Numbers](Array/3483-unique-3-digit-even-numbers/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-09-11 | 2026-09-11 |
 | 3536 | [Maximum Product of Two Digits](Math/3536-maximum-product-of-two-digits/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-07-25 | 2026-07-25 |
+| 3561 | [Resulting String After Adjacent Removals](String/3561-resulting-string-after-adjacent-removals/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-12-05 | 2026-12-05 |
 | 3619 | [Count Islands With Total Value Divisible by K](Array/3619-count-islands-with-total-value-divisible-by-k/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-10-26 | 2026-10-26 |
 | 3693 | [Climbing Stairs II](Array/3693-climbing-stairs-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-11-10 | 2026-11-10 |
 | 3727 | [Maximum Alternating Sum of Squares](Array/3727-maximum-alternating-sum-of-squares/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-13 | 2026-10-13 |

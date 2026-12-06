@@ -41,3 +41,4 @@ Filed under their main topic, but they use this one too.
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](../String/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/README.md) | String | Medium | Solved |
 | 1614 | [Maximum Nesting Depth of the Parentheses](../String/1614-maximum-nesting-depth-of-the-parentheses/README.md) | String | Easy | Solved |
 | 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Array | Medium | Solved |
+| 3561 | [Resulting String After Adjacent Removals](../String/3561-resulting-string-after-adjacent-removals/README.md) | String | Medium | Solved |

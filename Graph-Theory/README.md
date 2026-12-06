@@ -23,3 +23,4 @@ Filed under their main topic, but they use this one too.
 | 785 | [Is Graph Bipartite?](../Depth-First-Search/0785-is-graph-bipartite/README.md) | Depth-First Search | Medium | Solved |
 | 802 | [Find Eventual Safe States](../Depth-First-Search/0802-find-eventual-safe-states/README.md) | Depth-First Search | Medium | Solved |
 | 1584 | [Min Cost to Connect All Points](../Array/1584-min-cost-to-connect-all-points/README.md) | Array | Medium | Solved |
+| 2097 | [Valid Arrangement of Pairs](../Array/2097-valid-arrangement-of-pairs/README.md) | Array | Hard | Solved |

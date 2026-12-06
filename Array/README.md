@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 143 | 137 | 6 | 41 | 84 | 18 |
+| 144 | 138 | 6 | 41 | 84 | 19 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -115,6 +115,7 @@
 | 1901 | [Find a Peak Element II](../Array/1901-find-a-peak-element-ii/README.md) | Medium | Solved | 3 | cpp | 2026-06-07 |
 | 1967 | [Number of Strings That Appear as Substrings in Word](../Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Easy | Solved | 2 | cpp | 2026-11-22 |
 | 2089 | [Find Target Indices After Sorting Array](../Array/2089-find-target-indices-after-sorting-array/README.md) | Easy | Solved | 1 | cpp | 2026-10-19 |
+| 2097 | [Valid Arrangement of Pairs](../Array/2097-valid-arrangement-of-pairs/README.md) | Hard | Solved | 1 | cpp | 2026-12-06 |
 | 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Medium | Solved | 1 | cpp | 2026-07-27 |
 | 2149 | [Rearrange Array Elements by Sign](../Array/2149-rearrange-array-elements-by-sign/README.md) | Medium | Solved | 1 | cpp | 2025-10-12 |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](../Array/2267-check-if-there-is-a-valid-parentheses-string-path/README.md) | Hard | Solved | 1 | cpp | 2026-09-29 |
