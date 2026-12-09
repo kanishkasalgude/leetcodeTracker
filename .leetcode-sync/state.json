@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2210807603,
+  "synced_through": 2211574290,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -5845,6 +5845,24 @@
       },
       "submissions": [
         {"id":2210807603,"status":"Accepted","lang":"cpp","timestamp":1796565190,"runtime":"498 ms","memory":"311.7 MB"}
+      ]
+    },
+    "minimum-number-of-food-buckets-to-feed-the-hamsters": {
+      "id": "2086",
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "difficulty": "Medium",
+      "tags": ["String","Dynamic Programming","Greedy"],
+      "topic": "String",
+      "dir": "String/2086-minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "first_attempt_at": 1796653828,
+      "last_attempt_at": 1796653828,
+      "solved_at": 1796653828,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2211574290,"status":"Accepted","lang":"cpp","timestamp":1796653828,"runtime":"2782 ms","memory":"14.6 MB"}
+      },
+      "submissions": [
+        {"id":2211574290,"status":"Accepted","lang":"cpp","timestamp":1796653828,"runtime":"2782 ms","memory":"14.6 MB"}
       ]
     }
   }

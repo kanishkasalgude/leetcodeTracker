@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 313 | 304 | 9 | 118 | 156 | 30 | 2026-12-06 |
+| 314 | 305 | 9 | 118 | 157 | 30 | 2026-12-07 |
 
 ## Topics
 
@@ -13,7 +13,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | [Array](Array/README.md) | 144 | 138 | 6 | 41 | 84 | 19 |
 | [Database](Database/README.md) | 51 | 51 | 0 | 33 | 17 | 1 |
 | [Hash Table](Hash-Table/README.md) | 21 | 21 | 0 | 8 | 9 | 4 |
-| [String](String/README.md) | 19 | 19 | 0 | 7 | 8 | 4 |
+| [String](String/README.md) | 20 | 20 | 0 | 7 | 9 | 4 |
 | [Tree](Tree/README.md) | 19 | 19 | 0 | 6 | 13 | 0 |
 | [Math](Math/README.md) | 16 | 14 | 2 | 8 | 8 | 0 |
 | [Linked List](Linked-List/README.md) | 12 | 12 | 0 | 3 | 8 | 1 |
@@ -45,6 +45,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-07 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](String/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Accepted | cpp |
 | 2026-12-06 | [2097. Valid Arrangement of Pairs](Array/2097-valid-arrangement-of-pairs/README.md) | Accepted | cpp |
 | 2026-12-05 | [3561. Resulting String After Adjacent Removals](String/3561-resulting-string-after-adjacent-removals/README.md) | Accepted | cpp |
 | 2026-12-04 | [3884. First Matching Character From Both Ends](Two-Pointers/3884-first-matching-character-from-both-ends/README.md) | Accepted | cpp |
@@ -59,13 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-23 | [1352. Product of the Last K Numbers](Array/1352-product-of-the-last-k-numbers/README.md) | Accepted | cpp |
 | 2026-11-22 | [1967. Number of Strings That Appear as Substrings in Word](Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Accepted | cpp |
 | 2026-11-22 | [1967. Number of Strings That Appear as Substrings in Word](Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Runtime Error | cpp |
-| 2026-11-22 | [2124. Check if All A's Appears Before All B's](String/2124-check-if-all-as-appears-before-all-bs/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 5 | 6 |
+| 2026-12 | 6 | 7 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -341,6 +341,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1934 | [Confirmation Rate](Database/1934-confirmation-rate/README.md) | [Database](Database/README.md) | Medium | Solved | 2 | 2026-10-25 | 2026-10-25 |
 | 1967 | [Number of Strings That Appear as Substrings in Word](Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-11-22 | 2026-11-22 |
 | 1978 | [Employees Whose Manager Left the Company](Database/1978-employees-whose-manager-left-the-company/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-02 | 2026-11-02 |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](String/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-12-07 | 2026-12-07 |
 | 2089 | [Find Target Indices After Sorting Array](Array/2089-find-target-indices-after-sorting-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-10-19 | 2026-10-19 |
 | 2095 | [Delete the Middle Node of a Linked List](Linked-List/2095-delete-the-middle-node-of-a-linked-list/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 2 | 2025-08-18 | 2025-08-18 |
 | 2097 | [Valid Arrangement of Pairs](Array/2097-valid-arrangement-of-pairs/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-12-06 | 2026-12-06 |
