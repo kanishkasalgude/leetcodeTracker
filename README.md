@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 314 | 305 | 9 | 118 | 157 | 30 | 2026-12-07 |
+| 315 | 306 | 9 | 118 | 157 | 31 | 2026-12-09 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 144 | 138 | 6 | 41 | 84 | 19 |
+| [Array](Array/README.md) | 145 | 139 | 6 | 41 | 84 | 20 |
 | [Database](Database/README.md) | 51 | 51 | 0 | 33 | 17 | 1 |
 | [Hash Table](Hash-Table/README.md) | 21 | 21 | 0 | 8 | 9 | 4 |
 | [String](String/README.md) | 20 | 20 | 0 | 7 | 9 | 4 |
@@ -45,6 +45,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-09 | [2301. Match Substring After Replacement](Array/2301-match-substring-after-replacement/README.md) | Accepted | python |
 | 2026-12-07 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](String/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Accepted | cpp |
 | 2026-12-06 | [2097. Valid Arrangement of Pairs](Array/2097-valid-arrangement-of-pairs/README.md) | Accepted | cpp |
 | 2026-12-05 | [3561. Resulting String After Adjacent Removals](String/3561-resulting-string-after-adjacent-removals/README.md) | Accepted | cpp |
@@ -59,13 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-24 | [3411. Maximum Subarray With Equal Products](Array/3411-maximum-subarray-with-equal-products/README.md) | Accepted | python3 |
 | 2026-11-23 | [1352. Product of the Last K Numbers](Array/1352-product-of-the-last-k-numbers/README.md) | Accepted | cpp |
 | 2026-11-22 | [1967. Number of Strings That Appear as Substrings in Word](Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Accepted | cpp |
-| 2026-11-22 | [1967. Number of Strings That Appear as Substrings in Word](Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Runtime Error | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 6 | 7 |
+| 2026-12 | 7 | 8 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -352,6 +352,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2243 | [Calculate Digit Sum of a String](String/2243-calculate-digit-sum-of-a-string/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-11-16 | 2026-11-16 |
 | 2265 | [Count Nodes Equal to Average of Subtree](Tree/2265-count-nodes-equal-to-average-of-subtree/README.md) | [Tree](Tree/README.md) | Medium | Solved | 1 | 2026-09-10 | 2026-09-10 |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](Array/2267-check-if-there-is-a-valid-parentheses-string-path/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-09-29 | 2026-09-29 |
+| 2301 | [Match Substring After Replacement](Array/2301-match-substring-after-replacement/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-12-09 | 2026-12-09 |
 | 2315 | [Count Asterisks](String/2315-count-asterisks/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2025-07-03 | 2025-07-03 |
 | 2356 | [Number of Unique Subjects Taught by Each Teacher](Database/2356-number-of-unique-subjects-taught-by-each-teacher/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-28 | 2026-10-28 |
 | 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](Two-Pointers/2472-maximum-number-of-non-overlapping-palindrome-substrings/README.md) | [Two Pointers](Two-Pointers/README.md) | Hard | Solved | 1 | 2026-09-15 | 2026-09-15 |

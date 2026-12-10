@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2211574290,
+  "synced_through": 2213123331,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -5863,6 +5863,24 @@
       },
       "submissions": [
         {"id":2211574290,"status":"Accepted","lang":"cpp","timestamp":1796653828,"runtime":"2782 ms","memory":"14.6 MB"}
+      ]
+    },
+    "match-substring-after-replacement": {
+      "id": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "difficulty": "Hard",
+      "tags": ["Array","Hash Table","String","String Matching"],
+      "topic": "Array",
+      "dir": "Array/2301-match-substring-after-replacement",
+      "first_attempt_at": 1796816117,
+      "last_attempt_at": 1796816117,
+      "solved_at": 1796816117,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":2213123331,"status":"Accepted","lang":"python","timestamp":1796816117,"runtime":"3025 ms","memory":"12.8 MB"}
+      },
+      "submissions": [
+        {"id":2213123331,"status":"Accepted","lang":"python","timestamp":1796816117,"runtime":"3025 ms","memory":"12.8 MB"}
       ]
     }
   }
