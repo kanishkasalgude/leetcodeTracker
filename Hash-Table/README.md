@@ -54,6 +54,7 @@ Filed under their main topic, but they use this one too.
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
 | 1357 | [Apply Discount Every n Orders](../Array/1357-apply-discount-every-n-orders/README.md) | Array | Medium | Solved |
 | 1512 | [Number of Good Pairs](../Array/1512-number-of-good-pairs/README.md) | Array | Easy | Solved |
+| 2295 | [Replace Elements in an Array](../Array/2295-replace-elements-in-an-array/README.md) | Array | Medium | Solved |
 | 2301 | [Match Substring After Replacement](../Array/2301-match-substring-after-replacement/README.md) | Array | Hard | Solved |
 | 2747 | [Count Zero Request Servers](../Array/2747-count-zero-request-servers/README.md) | Array | Medium | Solved |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](../Array/2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md) | Array | Hard | Solved |

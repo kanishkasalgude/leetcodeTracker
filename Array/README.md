@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 145 | 139 | 6 | 41 | 84 | 20 |
+| 146 | 140 | 6 | 41 | 85 | 20 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -119,6 +119,7 @@
 | 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Medium | Solved | 1 | cpp | 2026-07-27 |
 | 2149 | [Rearrange Array Elements by Sign](../Array/2149-rearrange-array-elements-by-sign/README.md) | Medium | Solved | 1 | cpp | 2025-10-12 |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](../Array/2267-check-if-there-is-a-valid-parentheses-string-path/README.md) | Hard | Solved | 1 | cpp | 2026-09-29 |
+| 2295 | [Replace Elements in an Array](../Array/2295-replace-elements-in-an-array/README.md) | Medium | Solved | 1 | python | 2026-12-10 |
 | 2301 | [Match Substring After Replacement](../Array/2301-match-substring-after-replacement/README.md) | Hard | Solved | 1 | python | 2026-12-09 |
 | 2567 | [Minimum Score by Changing Two Elements](../Array/2567-minimum-score-by-changing-two-elements/README.md) | Medium | Solved | 1 | python | 2026-11-19 |
 | 2747 | [Count Zero Request Servers](../Array/2747-count-zero-request-servers/README.md) | Medium | Solved | 1 | cpp | 2026-11-06 |
