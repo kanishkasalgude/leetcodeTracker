@@ -50,6 +50,7 @@ Filed under their main topic, but they use this one too.
 | 1267 | [Count Servers that Communicate](../Array/1267-count-servers-that-communicate/README.md) | Array | Medium | Solved |
 | 1373 | [Maximum Sum BST in Binary Tree](../Dynamic-Programming/1373-maximum-sum-bst-in-binary-tree/README.md) | Dynamic Programming | Hard | Solved |
 | 1631 | [Path With Minimum Effort](../Array/1631-path-with-minimum-effort/README.md) | Array | Medium | Solved |
+| 1992 | [Find All Groups of Farmland](../Array/1992-find-all-groups-of-farmland/README.md) | Array | Medium | Solved |
 | 2097 | [Valid Arrangement of Pairs](../Array/2097-valid-arrangement-of-pairs/README.md) | Array | Hard | Solved |
 | 2265 | [Count Nodes Equal to Average of Subtree](../Tree/2265-count-nodes-equal-to-average-of-subtree/README.md) | Tree | Medium | Solved |
 | 3331 | [Find Subtree Sizes After Changes](../Array/3331-find-subtree-sizes-after-changes/README.md) | Array | Medium | Solved |

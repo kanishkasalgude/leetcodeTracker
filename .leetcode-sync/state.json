@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2213984338,
+  "synced_through": 2218421380,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -5899,6 +5899,61 @@
       },
       "submissions": [
         {"id":2213984338,"status":"Accepted","lang":"python","timestamp":1796909177,"runtime":"91 ms","memory":"50.4 MB"}
+      ]
+    },
+    "maximum-product-of-three-elements-after-one-replacement": {
+      "id": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/3732-maximum-product-of-three-elements-after-one-replacement",
+      "first_attempt_at": 1797064890,
+      "last_attempt_at": 1797064890,
+      "solved_at": 1797064890,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":2215281837,"status":"Accepted","lang":"python","timestamp":1797064890,"runtime":"200 ms","memory":"23.3 MB"}
+      },
+      "submissions": [
+        {"id":2215281837,"status":"Accepted","lang":"python","timestamp":1797064890,"runtime":"200 ms","memory":"23.3 MB"}
+      ]
+    },
+    "find-all-groups-of-farmland": {
+      "id": "1992",
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "difficulty": "Medium",
+      "tags": ["Array","Depth-First Search","Breadth-First Search","Matrix"],
+      "topic": "Array",
+      "dir": "Array/1992-find-all-groups-of-farmland",
+      "first_attempt_at": 1797354005,
+      "last_attempt_at": 1797354005,
+      "solved_at": 1797354005,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":2217840596,"status":"Accepted","lang":"python","timestamp":1797354005,"runtime":"90 ms","memory":"34.8 MB"}
+      },
+      "submissions": [
+        {"id":2217840596,"status":"Accepted","lang":"python","timestamp":1797354005,"runtime":"90 ms","memory":"34.8 MB"}
+      ]
+    },
+    "longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
+      "id": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "first_attempt_at": 1797403837,
+      "last_attempt_at": 1797426195,
+      "solved_at": 1797426195,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":2218421380,"status":"Accepted","lang":"python","timestamp":1797426195,"runtime":"515 ms","memory":"27.9 MB"}
+      },
+      "submissions": [
+        {"id":2218200381,"status":"Wrong Answer","lang":"python","timestamp":1797403837,"runtime":null,"memory":null},
+        {"id":2218421380,"status":"Accepted","lang":"python","timestamp":1797426195,"runtime":"515 ms","memory":"27.9 MB"}
       ]
     }
   }

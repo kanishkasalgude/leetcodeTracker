@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 316 | 307 | 9 | 118 | 158 | 31 | 2026-12-10 |
+| 319 | 310 | 9 | 118 | 161 | 31 | 2026-12-16 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 146 | 140 | 6 | 41 | 85 | 20 |
+| [Array](Array/README.md) | 149 | 143 | 6 | 41 | 88 | 20 |
 | [Database](Database/README.md) | 51 | 51 | 0 | 33 | 17 | 1 |
 | [Hash Table](Hash-Table/README.md) | 21 | 21 | 0 | 8 | 9 | 4 |
 | [String](String/README.md) | 20 | 20 | 0 | 7 | 9 | 4 |
@@ -45,6 +45,10 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-16 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | Accepted | python |
+| 2026-12-16 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | Wrong Answer | python |
+| 2026-12-15 | [1992. Find All Groups of Farmland](Array/1992-find-all-groups-of-farmland/README.md) | Accepted | python |
+| 2026-12-12 | [3732. Maximum Product of Three Elements After One Replacement](Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Accepted | python |
 | 2026-12-10 | [2295. Replace Elements in an Array](Array/2295-replace-elements-in-an-array/README.md) | Accepted | python |
 | 2026-12-09 | [2301. Match Substring After Replacement](Array/2301-match-substring-after-replacement/README.md) | Accepted | python |
 | 2026-12-07 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](String/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Accepted | cpp |
@@ -56,16 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-01 | [1201. Ugly Number III](Math/1201-ugly-number-iii/README.md) | Accepted | cpp |
 | 2026-11-30 | [1357. Apply Discount Every n Orders](Array/1357-apply-discount-every-n-orders/README.md) | Accepted | cpp |
 | 2026-11-30 | [1357. Apply Discount Every n Orders](Array/1357-apply-discount-every-n-orders/README.md) | Wrong Answer | cpp |
-| 2026-11-27 | [3946. Maximum Number of Items From Sale I](Array/3946-maximum-number-of-items-from-sale-i/README.md) | Accepted | cpp |
-| 2026-11-25 | [3934. Smallest Unique Subarray](Array/3934-smallest-unique-subarray/README.md) | Accepted | cpp |
-| 2026-11-24 | [3411. Maximum Subarray With Equal Products](Array/3411-maximum-subarray-with-equal-products/README.md) | Accepted | python3 |
-| 2026-11-23 | [1352. Product of the Last K Numbers](Array/1352-product-of-the-last-k-numbers/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 8 | 9 |
+| 2026-12 | 11 | 13 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -341,6 +341,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1934 | [Confirmation Rate](Database/1934-confirmation-rate/README.md) | [Database](Database/README.md) | Medium | Solved | 2 | 2026-10-25 | 2026-10-25 |
 | 1967 | [Number of Strings That Appear as Substrings in Word](Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-11-22 | 2026-11-22 |
 | 1978 | [Employees Whose Manager Left the Company](Database/1978-employees-whose-manager-left-the-company/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-02 | 2026-11-02 |
+| 1992 | [Find All Groups of Farmland](Array/1992-find-all-groups-of-farmland/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-15 | 2026-12-15 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](String/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-12-07 | 2026-12-07 |
 | 2089 | [Find Target Indices After Sorting Array](Array/2089-find-target-indices-after-sorting-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-10-19 | 2026-10-19 |
 | 2095 | [Delete the Middle Node of a Linked List](Linked-List/2095-delete-the-middle-node-of-a-linked-list/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 2 | 2025-08-18 | 2025-08-18 |
@@ -375,7 +376,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3619 | [Count Islands With Total Value Divisible by K](Array/3619-count-islands-with-total-value-divisible-by-k/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-10-26 | 2026-10-26 |
 | 3693 | [Climbing Stairs II](Array/3693-climbing-stairs-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-11-10 | 2026-11-10 |
 | 3727 | [Maximum Alternating Sum of Squares](Array/3727-maximum-alternating-sum-of-squares/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-13 | 2026-10-13 |
+| 3732 | [Maximum Product of Three Elements After One Replacement](Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-12 | 2026-12-12 |
 | 3736 | [Minimum Moves to Equal Array Elements III](Array/3736-minimum-moves-to-equal-array-elements-iii/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-11-03 | 2026-11-03 |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-12-16 | 2026-12-16 |
 | 3783 | [Mirror Distance of an Integer](Math/3783-mirror-distance-of-an-integer/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-09-12 | 2026-09-12 |
 | 3789 | [Minimum Cost to Acquire Required Items](Math/3789-minimum-cost-to-acquire-required-items/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-11-11 | 2026-11-11 |
 | 3842 | [Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | [Array](Array/README.md) | Easy | Solved | 4 | 2026-02-15 | 2026-02-15 |

@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 146 | 140 | 6 | 41 | 85 | 20 |
+| 149 | 143 | 6 | 41 | 88 | 20 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -114,6 +114,7 @@
 | 1882 | [Process Tasks Using Servers](../Array/1882-process-tasks-using-servers/README.md) | Medium | Solved | 1 | cpp | 2026-11-07 |
 | 1901 | [Find a Peak Element II](../Array/1901-find-a-peak-element-ii/README.md) | Medium | Solved | 3 | cpp | 2026-06-07 |
 | 1967 | [Number of Strings That Appear as Substrings in Word](../Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Easy | Solved | 2 | cpp | 2026-11-22 |
+| 1992 | [Find All Groups of Farmland](../Array/1992-find-all-groups-of-farmland/README.md) | Medium | Solved | 1 | python | 2026-12-15 |
 | 2089 | [Find Target Indices After Sorting Array](../Array/2089-find-target-indices-after-sorting-array/README.md) | Easy | Solved | 1 | cpp | 2026-10-19 |
 | 2097 | [Valid Arrangement of Pairs](../Array/2097-valid-arrangement-of-pairs/README.md) | Hard | Solved | 1 | cpp | 2026-12-06 |
 | 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Medium | Solved | 1 | cpp | 2026-07-27 |
@@ -136,7 +137,9 @@
 | 3619 | [Count Islands With Total Value Divisible by K](../Array/3619-count-islands-with-total-value-divisible-by-k/README.md) | Medium | Solved | 2 | python3 | 2026-10-26 |
 | 3693 | [Climbing Stairs II](../Array/3693-climbing-stairs-ii/README.md) | Medium | Solved | 1 | python | 2026-11-10 |
 | 3727 | [Maximum Alternating Sum of Squares](../Array/3727-maximum-alternating-sum-of-squares/README.md) | Medium | Solved | 1 | cpp | 2026-10-13 |
+| 3732 | [Maximum Product of Three Elements After One Replacement](../Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Medium | Solved | 1 | python | 2026-12-12 |
 | 3736 | [Minimum Moves to Equal Array Elements III](../Array/3736-minimum-moves-to-equal-array-elements-iii/README.md) | Easy | Solved | 2 | cpp, python3 | 2026-11-03 |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](../Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | Medium | Solved | 2 | python | 2026-12-16 |
 | 3842 | [Toggle Light Bulbs](../Array/3842-toggle-light-bulbs/README.md) | Easy | Solved | 4 | cpp | 2026-02-15 |
 | 3843 | [First Element with Unique Frequency](../Array/3843-first-element-with-unique-frequency/README.md) | Medium | Attempted | 7 | cpp | - |
 | 3875 | [Construct Uniform Parity Array I](../Array/3875-construct-uniform-parity-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-09-02 |
