@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2218421380,
+  "synced_through": 2223236451,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -2662,13 +2662,15 @@
       "topic": "Array",
       "dir": "Array/2104-sum-of-subarray-ranges",
       "first_attempt_at": 1785168072,
-      "last_attempt_at": 1785168072,
+      "last_attempt_at": 1797789983,
       "solved_at": 1785168072,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2083601721,"status":"Accepted","lang":"cpp","timestamp":1785168072,"runtime":"1 ms","memory":"17.2 MB"}
+        "cpp": {"file":"solution.cpp","id":2083601721,"status":"Accepted","lang":"cpp","timestamp":1785168072,"runtime":"1 ms","memory":"17.2 MB"},
+        "python": {"file":"solution_python2.py","id":2221381540,"status":"Accepted","lang":"python","timestamp":1797789983,"runtime":"19 ms","memory":"12.2 MB"}
       },
       "submissions": [
-        {"id":2083601721,"status":"Accepted","lang":"cpp","timestamp":1785168072,"runtime":"1 ms","memory":"17.2 MB"}
+        {"id":2083601721,"status":"Accepted","lang":"cpp","timestamp":1785168072,"runtime":"1 ms","memory":"17.2 MB"},
+        {"id":2221381540,"status":"Accepted","lang":"python","timestamp":1797789983,"runtime":"19 ms","memory":"12.2 MB"}
       ]
     },
     "remove-k-digits": {
@@ -5954,6 +5956,80 @@
       "submissions": [
         {"id":2218200381,"status":"Wrong Answer","lang":"python","timestamp":1797403837,"runtime":null,"memory":null},
         {"id":2218421380,"status":"Accepted","lang":"python","timestamp":1797426195,"runtime":"515 ms","memory":"27.9 MB"}
+      ]
+    },
+    "longest-arithmetic-sequence-after-changing-at-most-one-element": {
+      "id": "3872",
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "difficulty": "Medium",
+      "tags": ["Array","Enumeration"],
+      "topic": "Array",
+      "dir": "Array/3872-longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "first_attempt_at": 1797493253,
+      "last_attempt_at": 1797493317,
+      "solved_at": 1797493317,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":2218965779,"status":"Accepted","lang":"python","timestamp":1797493317,"runtime":"1635 ms","memory":"28.1 MB"}
+      },
+      "submissions": [
+        {"id":2218965231,"status":"Wrong Answer","lang":"python","timestamp":1797493253,"runtime":null,"memory":null},
+        {"id":2218965779,"status":"Accepted","lang":"python","timestamp":1797493317,"runtime":"1635 ms","memory":"28.1 MB"}
+      ]
+    },
+    "minimum-cost-to-divide-array-into-subarrays": {
+      "id": "3500",
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "difficulty": "Hard",
+      "tags": ["Array","Dynamic Programming","Prefix Sum","Li Chao Tree"],
+      "topic": "Array",
+      "dir": "Array/3500-minimum-cost-to-divide-array-into-subarrays",
+      "first_attempt_at": 1797579401,
+      "last_attempt_at": 1797579401,
+      "solved_at": 1797579401,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":2219663723,"status":"Accepted","lang":"python","timestamp":1797579401,"runtime":"2250 ms","memory":"12.4 MB"}
+      },
+      "submissions": [
+        {"id":2219663723,"status":"Accepted","lang":"python","timestamp":1797579401,"runtime":"2250 ms","memory":"12.4 MB"}
+      ]
+    },
+    "minimum-deletions-for-at-most-k-distinct-characters": {
+      "id": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Greedy","Sorting","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "first_attempt_at": 1797946270,
+      "last_attempt_at": 1797946717,
+      "solved_at": 1797946717,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2222619352,"status":"Accepted","lang":"cpp","timestamp":1797946717,"runtime":"1 ms","memory":"9.3 MB"}
+      },
+      "submissions": [
+        {"id":2222614120,"status":"Wrong Answer","lang":"cpp","timestamp":1797946270,"runtime":null,"memory":null},
+        {"id":2222619352,"status":"Accepted","lang":"cpp","timestamp":1797946717,"runtime":"1 ms","memory":"9.3 MB"}
+      ]
+    },
+    "total-appeal-of-a-string": {
+      "id": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "tags": ["Hash Table","String","Dynamic Programming"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/2262-total-appeal-of-a-string",
+      "first_attempt_at": 1798022371,
+      "last_attempt_at": 1798022371,
+      "solved_at": 1798022371,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223236451,"status":"Accepted","lang":"cpp","timestamp":1798022371,"runtime":"4 ms","memory":"14 MB"}
+      },
+      "submissions": [
+        {"id":2223236451,"status":"Accepted","lang":"cpp","timestamp":1798022371,"runtime":"4 ms","memory":"14 MB"}
       ]
     }
   }

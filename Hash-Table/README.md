@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 21 | 21 | 0 | 8 | 9 | 4 |
+| 23 | 23 | 0 | 9 | 9 | 5 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,8 @@
 | 1189 | [Maximum Number of Balloons](../Hash-Table/1189-maximum-number-of-balloons/README.md) | Easy | Solved | 1 | python | 2026-11-17 |
 | 1358 | [Number of Substrings Containing All Three Characters](../Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | Medium | Solved | 1 | cpp | 2026-09-13 |
 | 1781 | [Sum of Beauty of All Substrings](../Hash-Table/1781-sum-of-beauty-of-all-substrings/README.md) | Medium | Solved | 1 | cpp | 2026-06-21 |
+| 2262 | [Total Appeal of A String](../Hash-Table/2262-total-appeal-of-a-string/README.md) | Hard | Solved | 1 | cpp | 2026-12-23 |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](../Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Easy | Solved | 2 | cpp | 2026-12-22 |
 
 ## Also tagged Hash Table
 

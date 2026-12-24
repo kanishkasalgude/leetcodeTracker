@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 1 | 2026-07-27 | 2026-07-27 |
+| Medium | Solved | 2 | 2026-07-27 | 2026-07-27 |
 
 **Topics:** Array, Stack, Monotonic Stack
 
@@ -13,11 +13,13 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [cpp](solution.cpp) | Accepted | 1 ms | 17.2 MB | 2026-07-27 |
+| [python](solution_python2.py) | Accepted | 19 ms | 12.2 MB | 2026-12-20 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | Accepted | python | 19 ms | 12.2 MB |
 | 2026-07-27 | Accepted | cpp | 1 ms | 17.2 MB |
 
 ## Problem

@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 149 | 143 | 6 | 41 | 88 | 20 |
+| 151 | 145 | 6 | 41 | 89 | 21 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -117,7 +117,7 @@
 | 1992 | [Find All Groups of Farmland](../Array/1992-find-all-groups-of-farmland/README.md) | Medium | Solved | 1 | python | 2026-12-15 |
 | 2089 | [Find Target Indices After Sorting Array](../Array/2089-find-target-indices-after-sorting-array/README.md) | Easy | Solved | 1 | cpp | 2026-10-19 |
 | 2097 | [Valid Arrangement of Pairs](../Array/2097-valid-arrangement-of-pairs/README.md) | Hard | Solved | 1 | cpp | 2026-12-06 |
-| 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Medium | Solved | 1 | cpp | 2026-07-27 |
+| 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Medium | Solved | 2 | cpp, python | 2026-07-27 |
 | 2149 | [Rearrange Array Elements by Sign](../Array/2149-rearrange-array-elements-by-sign/README.md) | Medium | Solved | 1 | cpp | 2025-10-12 |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](../Array/2267-check-if-there-is-a-valid-parentheses-string-path/README.md) | Hard | Solved | 1 | cpp | 2026-09-29 |
 | 2295 | [Replace Elements in an Array](../Array/2295-replace-elements-in-an-array/README.md) | Medium | Solved | 1 | python | 2026-12-10 |
@@ -134,6 +134,7 @@
 | 3364 | [Minimum Positive Sum Subarray ](../Array/3364-minimum-positive-sum-subarray/README.md) | Easy | Solved | 1 | cpp | 2026-11-14 |
 | 3411 | [Maximum Subarray With Equal Products](../Array/3411-maximum-subarray-with-equal-products/README.md) | Easy | Solved | 1 | python3 | 2026-11-24 |
 | 3483 | [Unique 3-Digit Even Numbers](../Array/3483-unique-3-digit-even-numbers/README.md) | Easy | Solved | 2 | cpp | 2026-09-11 |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](../Array/3500-minimum-cost-to-divide-array-into-subarrays/README.md) | Hard | Solved | 1 | python | 2026-12-18 |
 | 3619 | [Count Islands With Total Value Divisible by K](../Array/3619-count-islands-with-total-value-divisible-by-k/README.md) | Medium | Solved | 2 | python3 | 2026-10-26 |
 | 3693 | [Climbing Stairs II](../Array/3693-climbing-stairs-ii/README.md) | Medium | Solved | 1 | python | 2026-11-10 |
 | 3727 | [Maximum Alternating Sum of Squares](../Array/3727-maximum-alternating-sum-of-squares/README.md) | Medium | Solved | 1 | cpp | 2026-10-13 |
@@ -142,6 +143,7 @@
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](../Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | Medium | Solved | 2 | python | 2026-12-16 |
 | 3842 | [Toggle Light Bulbs](../Array/3842-toggle-light-bulbs/README.md) | Easy | Solved | 4 | cpp | 2026-02-15 |
 | 3843 | [First Element with Unique Frequency](../Array/3843-first-element-with-unique-frequency/README.md) | Medium | Attempted | 7 | cpp | - |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](../Array/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/README.md) | Medium | Solved | 2 | python | 2026-12-17 |
 | 3875 | [Construct Uniform Parity Array I](../Array/3875-construct-uniform-parity-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-09-02 |
 | 3876 | [Construct Uniform Parity Array II](../Array/3876-construct-uniform-parity-array-ii/README.md) | Medium | Solved | 1 | cpp | 2026-09-03 |
 | 3886 | [Sum of Sortable Integers](../Array/3886-sum-of-sortable-integers/README.md) | Hard | Attempted | 1 | python | - |
