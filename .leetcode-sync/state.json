@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2223236451,
+  "synced_through": 2224033456,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -6030,6 +6030,24 @@
       },
       "submissions": [
         {"id":2223236451,"status":"Accepted","lang":"cpp","timestamp":1798022371,"runtime":"4 ms","memory":"14 MB"}
+      ]
+    },
+    "bulb-switcher": {
+      "id": "319",
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "difficulty": "Medium",
+      "tags": ["Math","Brainteaser"],
+      "topic": "Math",
+      "dir": "Math/0319-bulb-switcher",
+      "first_attempt_at": 1798121997,
+      "last_attempt_at": 1798121997,
+      "solved_at": 1798121997,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224033456,"status":"Accepted","lang":"cpp","timestamp":1798121997,"runtime":"0 ms","memory":"8 MB"}
+      },
+      "submissions": [
+        {"id":2224033456,"status":"Accepted","lang":"cpp","timestamp":1798121997,"runtime":"0 ms","memory":"8 MB"}
       ]
     }
   }

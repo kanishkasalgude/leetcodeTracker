@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 323 | 314 | 9 | 119 | 162 | 33 | 2026-12-23 |
+| 324 | 315 | 9 | 119 | 163 | 33 | 2026-12-24 |
 
 ## Topics
 
@@ -15,7 +15,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | [Hash Table](Hash-Table/README.md) | 23 | 23 | 0 | 9 | 9 | 5 |
 | [String](String/README.md) | 20 | 20 | 0 | 7 | 9 | 4 |
 | [Tree](Tree/README.md) | 19 | 19 | 0 | 6 | 13 | 0 |
-| [Math](Math/README.md) | 16 | 14 | 2 | 8 | 8 | 0 |
+| [Math](Math/README.md) | 17 | 15 | 2 | 8 | 9 | 0 |
 | [Linked List](Linked-List/README.md) | 12 | 12 | 0 | 3 | 8 | 1 |
 | [Stack](Stack/README.md) | 8 | 8 | 0 | 5 | 3 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 7 | 6 | 1 | 4 | 2 | 1 |
@@ -45,6 +45,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-24 | [319. Bulb Switcher](Math/0319-bulb-switcher/README.md) | Accepted | cpp |
 | 2026-12-23 | [2262. Total Appeal of A String](Hash-Table/2262-total-appeal-of-a-string/README.md) | Accepted | cpp |
 | 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Accepted | cpp |
 | 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Wrong Answer | cpp |
@@ -59,13 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-10 | [2295. Replace Elements in an Array](Array/2295-replace-elements-in-an-array/README.md) | Accepted | python |
 | 2026-12-09 | [2301. Match Substring After Replacement](Array/2301-match-substring-after-replacement/README.md) | Accepted | python |
 | 2026-12-07 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](String/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Accepted | cpp |
-| 2026-12-06 | [2097. Valid Arrangement of Pairs](Array/2097-valid-arrangement-of-pairs/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 15 | 20 |
+| 2026-12 | 16 | 21 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -207,6 +207,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-09-23 | 2025-09-23 |
 | 297 | [Serialize and Deserialize Binary Tree](String/0297-serialize-and-deserialize-binary-tree/README.md) | [String](String/README.md) | Hard | Solved | 1 | 2026-01-27 | 2026-01-27 |
 | 301 | [Remove Invalid Parentheses](String/0301-remove-invalid-parentheses/README.md) | [String](String/README.md) | Hard | Solved | 1 | 2026-10-07 | 2026-10-07 |
+| 319 | [Bulb Switcher](Math/0319-bulb-switcher/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-12-24 | 2026-12-24 |
 | 328 | [Odd Even Linked List](Linked-List/0328-odd-even-linked-list/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 1 | 2025-08-16 | 2025-08-16 |
 | 389 | [Find the Difference](Hash-Table/0389-find-the-difference/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-08-21 | 2026-08-21 |
 | 402 | [Remove K Digits](String/0402-remove-k-digits/README.md) | [String](String/README.md) | Medium | Solved | 5 | 2026-07-27 | 2026-07-27 |
