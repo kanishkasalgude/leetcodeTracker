@@ -42,6 +42,7 @@ Filed under their main topic, but they use this one too.
 | 543 | [Diameter of Binary Tree](../Tree/0543-diameter-of-binary-tree/README.md) | Tree | Easy | Solved |
 | 653 | [Two Sum IV - Input is a BST](../Hash-Table/0653-two-sum-iv-input-is-a-bst/README.md) | Hash Table | Easy | Solved |
 | 662 | [Maximum Width of Binary Tree](../Tree/0662-maximum-width-of-binary-tree/README.md) | Tree | Medium | Solved |
+| 672 | [Bulb Switcher II](../Math/0672-bulb-switcher-ii/README.md) | Math | Medium | Solved |
 | 733 | [Flood Fill](../Array/0733-flood-fill/README.md) | Array | Easy | Solved |
 | 863 | [All Nodes Distance K in Binary Tree](../Hash-Table/0863-all-nodes-distance-k-in-binary-tree/README.md) | Hash Table | Medium | Solved |
 | 987 | [Vertical Order Traversal of a Binary Tree](../Hash-Table/0987-vertical-order-traversal-of-a-binary-tree/README.md) | Hash Table | Hard | Solved |

@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 324 | 315 | 9 | 119 | 163 | 33 | 2026-12-24 |
+| 325 | 316 | 9 | 119 | 164 | 33 | 2026-12-25 |
 
 ## Topics
 
@@ -15,7 +15,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | [Hash Table](Hash-Table/README.md) | 23 | 23 | 0 | 9 | 9 | 5 |
 | [String](String/README.md) | 20 | 20 | 0 | 7 | 9 | 4 |
 | [Tree](Tree/README.md) | 19 | 19 | 0 | 6 | 13 | 0 |
-| [Math](Math/README.md) | 17 | 15 | 2 | 8 | 9 | 0 |
+| [Math](Math/README.md) | 18 | 16 | 2 | 8 | 10 | 0 |
 | [Linked List](Linked-List/README.md) | 12 | 12 | 0 | 3 | 8 | 1 |
 | [Stack](Stack/README.md) | 8 | 8 | 0 | 5 | 3 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 7 | 6 | 1 | 4 | 2 | 1 |
@@ -45,6 +45,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-25 | [672. Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | Accepted | cpp |
+| 2026-12-25 | [672. Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | Wrong Answer | cpp |
 | 2026-12-24 | [319. Bulb Switcher](Math/0319-bulb-switcher/README.md) | Accepted | cpp |
 | 2026-12-23 | [2262. Total Appeal of A String](Hash-Table/2262-total-appeal-of-a-string/README.md) | Accepted | cpp |
 | 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Accepted | cpp |
@@ -58,14 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-15 | [1992. Find All Groups of Farmland](Array/1992-find-all-groups-of-farmland/README.md) | Accepted | python |
 | 2026-12-12 | [3732. Maximum Product of Three Elements After One Replacement](Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Accepted | python |
 | 2026-12-10 | [2295. Replace Elements in an Array](Array/2295-replace-elements-in-an-array/README.md) | Accepted | python |
-| 2026-12-09 | [2301. Match Substring After Replacement](Array/2301-match-substring-after-replacement/README.md) | Accepted | python |
-| 2026-12-07 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](String/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 16 | 21 |
+| 2026-12 | 17 | 23 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -244,6 +244,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 630 | [Course Schedule III](Array/0630-course-schedule-iii/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-10-19 | 2026-10-19 |
 | 653 | [Two Sum IV - Input is a BST](Hash-Table/0653-two-sum-iv-input-is-a-bst/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-06-13 | 2026-06-13 |
 | 662 | [Maximum Width of Binary Tree](Tree/0662-maximum-width-of-binary-tree/README.md) | [Tree](Tree/README.md) | Medium | Solved | 2 | 2026-01-25 | 2026-01-25 |
+| 672 | [Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | [Math](Math/README.md) | Medium | Solved | 2 | 2026-12-25 | 2026-12-25 |
 | 700 | [Search in a Binary Search Tree](Tree/0700-search-in-a-binary-search-tree/README.md) | [Tree](Tree/README.md) | Easy | Solved | 1 | 2026-04-18 | 2026-04-18 |
 | 701 | [Insert into a Binary Search Tree](Tree/0701-insert-into-a-binary-search-tree/README.md) | [Tree](Tree/README.md) | Medium | Solved | 2 | 2026-04-27 | 2026-04-27 |
 | 704 | [Binary Search](Array/0704-binary-search/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2025-12-06 | 2025-12-06 |

@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 17 | 15 | 2 | 8 | 9 | 0 |
+| 18 | 16 | 2 | 8 | 10 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | 69 | [Sqrt(x)](../Math/0069-sqrtx/README.md) | Easy | Solved | 1 | cpp | 2025-07-05 |
 | 231 | [Power of Two](../Math/0231-power-of-two/README.md) | Easy | Solved | 3 | cpp | 2026-07-07 |
 | 319 | [Bulb Switcher](../Math/0319-bulb-switcher/README.md) | Medium | Solved | 1 | cpp | 2026-12-24 |
+| 672 | [Bulb Switcher II](../Math/0672-bulb-switcher-ii/README.md) | Medium | Solved | 2 | cpp | 2026-12-25 |
 | 836 | [Rectangle Overlap](../Math/0836-rectangle-overlap/README.md) | Easy | Solved | 1 | cpp | 2026-09-14 |
 | 1201 | [Ugly Number III](../Math/1201-ugly-number-iii/README.md) | Medium | Solved | 1 | cpp | 2026-12-01 |
 | 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-06-15 |
