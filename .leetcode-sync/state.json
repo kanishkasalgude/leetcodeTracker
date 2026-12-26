@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224391470,
+  "synced_through": 2224916395,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -1529,16 +1529,19 @@
       "topic": "Array",
       "dir": "Array/3842-toggle-light-bulbs",
       "first_attempt_at": 1771123876,
-      "last_attempt_at": 1771124699,
+      "last_attempt_at": 1798260938,
       "solved_at": 1771124699,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1919585870,"status":"Accepted","lang":"cpp","timestamp":1771124699,"runtime":"13 ms","memory":"37.1 MB"}
+        "cpp": {"file":"solution.cpp","id":2224916395,"status":"Accepted","lang":"cpp","timestamp":1798260938,"runtime":"4 ms","memory":"32.9 MB"}
       },
       "submissions": [
         {"id":1919561770,"status":"Wrong Answer","lang":"cpp","timestamp":1771123876,"runtime":null,"memory":null},
         {"id":1919563518,"status":"Wrong Answer","lang":"cpp","timestamp":1771123934,"runtime":null,"memory":null},
         {"id":1919568005,"status":"Wrong Answer","lang":"cpp","timestamp":1771124083,"runtime":null,"memory":null},
-        {"id":1919585870,"status":"Accepted","lang":"cpp","timestamp":1771124699,"runtime":"13 ms","memory":"37.1 MB"}
+        {"id":1919585870,"status":"Accepted","lang":"cpp","timestamp":1771124699,"runtime":"13 ms","memory":"37.1 MB"},
+        {"id":2224907254,"status":"Accepted","lang":"cpp","timestamp":1798259832,"runtime":null,"memory":null},
+        {"id":2224916096,"status":"Wrong Answer","lang":"cpp","timestamp":1798260906,"runtime":null,"memory":null},
+        {"id":2224916395,"status":"Accepted","lang":"cpp","timestamp":1798260938,"runtime":"4 ms","memory":"32.9 MB"}
       ]
     },
     "first-element-with-unique-frequency": {
@@ -4040,13 +4043,14 @@
       "topic": "Database",
       "dir": "Database/1757-recyclable-and-low-fat-products",
       "first_attempt_at": 1792688007,
-      "last_attempt_at": 1792688007,
+      "last_attempt_at": 1798185927,
       "solved_at": 1792688007,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2179009171,"status":"Accepted","lang":"mysql","timestamp":1792688007,"runtime":"845 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2224431555,"status":"Accepted","lang":"mysql","timestamp":1798185927,"runtime":"477 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2179009171,"status":"Accepted","lang":"mysql","timestamp":1792688007,"runtime":"845 ms","memory":"0B"}
+        {"id":2179009171,"status":"Accepted","lang":"mysql","timestamp":1792688007,"runtime":"845 ms","memory":"0B"},
+        {"id":2224431555,"status":"Accepted","lang":"mysql","timestamp":1798185927,"runtime":"477 ms","memory":"0B"}
       ]
     },
     "find-customer-referee": {
@@ -4058,13 +4062,14 @@
       "topic": "Database",
       "dir": "Database/0584-find-customer-referee",
       "first_attempt_at": 1792688300,
-      "last_attempt_at": 1792688300,
+      "last_attempt_at": 1798186102,
       "solved_at": 1792688300,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2179013956,"status":"Accepted","lang":"mysql","timestamp":1792688300,"runtime":"584 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2224432914,"status":"Accepted","lang":"mysql","timestamp":1798186102,"runtime":"489 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2179013956,"status":"Accepted","lang":"mysql","timestamp":1792688300,"runtime":"584 ms","memory":"0B"}
+        {"id":2179013956,"status":"Accepted","lang":"mysql","timestamp":1792688300,"runtime":"584 ms","memory":"0B"},
+        {"id":2224432914,"status":"Accepted","lang":"mysql","timestamp":1798186102,"runtime":"489 ms","memory":"0B"}
       ]
     },
     "big-countries": {
@@ -4076,15 +4081,17 @@
       "topic": "Database",
       "dir": "Database/0595-big-countries",
       "first_attempt_at": 1792688574,
-      "last_attempt_at": 1792689019,
+      "last_attempt_at": 1798186310,
       "solved_at": 1792689019,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2179025920,"status":"Accepted","lang":"mysql","timestamp":1792689019,"runtime":"344 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2224434445,"status":"Accepted","lang":"mysql","timestamp":1798186310,"runtime":"277 ms","memory":"0B"}
       },
       "submissions": [
         {"id":2179018504,"status":"Wrong Answer","lang":"mysql","timestamp":1792688574,"runtime":null,"memory":null},
         {"id":2179025392,"status":"Wrong Answer","lang":"mysql","timestamp":1792688987,"runtime":null,"memory":null},
-        {"id":2179025920,"status":"Accepted","lang":"mysql","timestamp":1792689019,"runtime":"344 ms","memory":"0B"}
+        {"id":2179025920,"status":"Accepted","lang":"mysql","timestamp":1792689019,"runtime":"344 ms","memory":"0B"},
+        {"id":2224434162,"status":"Wrong Answer","lang":"mysql","timestamp":1798186272,"runtime":null,"memory":null},
+        {"id":2224434445,"status":"Accepted","lang":"mysql","timestamp":1798186310,"runtime":"277 ms","memory":"0B"}
       ]
     },
     "article-views-i": {

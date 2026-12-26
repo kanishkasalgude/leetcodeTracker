@@ -141,7 +141,7 @@
 | 3732 | [Maximum Product of Three Elements After One Replacement](../Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Medium | Solved | 1 | python | 2026-12-12 |
 | 3736 | [Minimum Moves to Equal Array Elements III](../Array/3736-minimum-moves-to-equal-array-elements-iii/README.md) | Easy | Solved | 2 | cpp, python3 | 2026-11-03 |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](../Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | Medium | Solved | 2 | python | 2026-12-16 |
-| 3842 | [Toggle Light Bulbs](../Array/3842-toggle-light-bulbs/README.md) | Easy | Solved | 4 | cpp | 2026-02-15 |
+| 3842 | [Toggle Light Bulbs](../Array/3842-toggle-light-bulbs/README.md) | Easy | Solved | 7 | cpp | 2026-02-15 |
 | 3843 | [First Element with Unique Frequency](../Array/3843-first-element-with-unique-frequency/README.md) | Medium | Attempted | 7 | cpp | - |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](../Array/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/README.md) | Medium | Solved | 2 | python | 2026-12-17 |
 | 3875 | [Construct Uniform Parity Array I](../Array/3875-construct-uniform-parity-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-09-02 |

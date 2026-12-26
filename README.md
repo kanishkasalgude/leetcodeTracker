@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 325 | 316 | 9 | 119 | 164 | 33 | 2026-12-25 |
+| 325 | 316 | 9 | 119 | 164 | 33 | 2026-12-26 |
 
 ## Topics
 
@@ -45,6 +45,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-26 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Accepted | cpp |
+| 2026-12-26 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Wrong Answer | cpp |
+| 2026-12-26 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Accepted | cpp |
+| 2026-12-25 | [595. Big Countries](Database/0595-big-countries/README.md) | Accepted | mysql |
+| 2026-12-25 | [595. Big Countries](Database/0595-big-countries/README.md) | Wrong Answer | mysql |
+| 2026-12-25 | [584. Find Customer Referee](Database/0584-find-customer-referee/README.md) | Accepted | mysql |
+| 2026-12-25 | [1757. Recyclable and Low Fat Products](Database/1757-recyclable-and-low-fat-products/README.md) | Accepted | mysql |
 | 2026-12-25 | [672. Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | Accepted | cpp |
 | 2026-12-25 | [672. Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | Wrong Answer | cpp |
 | 2026-12-24 | [319. Bulb Switcher](Math/0319-bulb-switcher/README.md) | Accepted | cpp |
@@ -53,19 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Wrong Answer | cpp |
 | 2026-12-20 | [2104. Sum of Subarray Ranges](Array/2104-sum-of-subarray-ranges/README.md) | Accepted | python |
 | 2026-12-18 | [3500. Minimum Cost to Divide Array Into Subarrays](Array/3500-minimum-cost-to-divide-array-into-subarrays/README.md) | Accepted | python |
-| 2026-12-17 | [3872. Longest Arithmetic Sequence After Changing At Most One Element](Array/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/README.md) | Accepted | python |
-| 2026-12-17 | [3872. Longest Arithmetic Sequence After Changing At Most One Element](Array/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/README.md) | Wrong Answer | python |
-| 2026-12-16 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | Accepted | python |
-| 2026-12-16 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | Wrong Answer | python |
-| 2026-12-15 | [1992. Find All Groups of Farmland](Array/1992-find-all-groups-of-farmland/README.md) | Accepted | python |
-| 2026-12-12 | [3732. Maximum Product of Three Elements After One Replacement](Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Accepted | python |
-| 2026-12-10 | [2295. Replace Elements in an Array](Array/2295-replace-elements-in-an-array/README.md) | Accepted | python |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 17 | 23 |
+| 2026-12 | 17 | 30 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -232,9 +232,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 560 | [Subarray Sum Equals K](Array/0560-subarray-sum-equals-k/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-10-14 | 2025-10-14 |
 | 570 | [Managers with at Least 5 Direct Reports](Database/0570-managers-with-at-least-5-direct-reports/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-10-24 | 2026-10-24 |
 | 577 | [Employee Bonus](Database/0577-employee-bonus/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-24 | 2026-10-24 |
-| 584 | [Find Customer Referee](Database/0584-find-customer-referee/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-22 | 2026-10-22 |
+| 584 | [Find Customer Referee](Database/0584-find-customer-referee/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-22 | 2026-10-22 |
 | 585 | [Investments in 2016](Database/0585-investments-in-2016/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-11-05 | 2026-11-05 |
-| 595 | [Big Countries](Database/0595-big-countries/README.md) | [Database](Database/README.md) | Easy | Solved | 3 | 2026-10-22 | 2026-10-22 |
+| 595 | [Big Countries](Database/0595-big-countries/README.md) | [Database](Database/README.md) | Easy | Solved | 5 | 2026-10-22 | 2026-10-22 |
 | 596 | [Classes With at Least 5 Students](Database/0596-classes-with-at-least-5-students/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-29 | 2026-10-29 |
 | 602 | [Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-11-04 | 2026-11-04 |
 | 610 | [Triangle Judgement](Database/0610-triangle-judgement/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-31 | 2026-10-31 |
@@ -330,7 +330,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1729 | [Find Followers Count](Database/1729-find-followers-count/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-29 | 2026-10-29 |
 | 1731 | [The Number of Employees Which Report to Each Employee](Database/1731-the-number-of-employees-which-report-to-each-employee/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-30 | 2026-10-30 |
 | 1752 | [Check if Array Is Sorted and Rotated](Array/1752-check-if-array-is-sorted-and-rotated/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-09-22 | 2025-09-22 |
-| 1757 | [Recyclable and Low Fat Products](Database/1757-recyclable-and-low-fat-products/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-22 | 2026-10-22 |
+| 1757 | [Recyclable and Low Fat Products](Database/1757-recyclable-and-low-fat-products/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-22 | 2026-10-22 |
 | 1781 | [Sum of Beauty of All Substrings](Hash-Table/1781-sum-of-beauty-of-all-substrings/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-06-21 | 2026-06-21 |
 | 1789 | [Primary Department for Each Employee](Database/1789-primary-department-for-each-employee/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-31 | 2026-10-31 |
 | 1833 | [Maximum Ice Cream Bars](Array/1833-maximum-ice-cream-bars/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-29 | 2026-10-29 |
@@ -386,7 +386,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](Array/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-12-16 | 2026-12-16 |
 | 3783 | [Mirror Distance of an Integer](Math/3783-mirror-distance-of-an-integer/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-09-12 | 2026-09-12 |
 | 3789 | [Minimum Cost to Acquire Required Items](Math/3789-minimum-cost-to-acquire-required-items/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-11-11 | 2026-11-11 |
-| 3842 | [Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | [Array](Array/README.md) | Easy | Solved | 4 | 2026-02-15 | 2026-02-15 |
+| 3842 | [Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | [Array](Array/README.md) | Easy | Solved | 7 | 2026-02-15 | 2026-02-15 |
 | 3843 | [First Element with Unique Frequency](Array/3843-first-element-with-unique-frequency/README.md) | [Array](Array/README.md) | Medium | Attempted | 7 | 2026-02-15 | - |
 | 3844 | [Longest Almost-Palindromic Substring](Two-Pointers/3844-longest-almost-palindromic-substring/README.md) | [Two Pointers](Two-Pointers/README.md) | Medium | Attempted | 1 | 2026-02-15 | - |
 | 3870 | [Count Commas in Range](Math/3870-count-commas-in-range/README.md) | [Math](Math/README.md) | Easy | Solved | 2 | 2026-09-08 | 2026-09-08 |

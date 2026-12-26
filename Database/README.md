@@ -17,9 +17,9 @@
 | 550 | [Game Play Analysis IV](../Database/0550-game-play-analysis-iv/README.md) | Medium | Solved | 1 | mysql | 2026-10-28 |
 | 570 | [Managers with at Least 5 Direct Reports](../Database/0570-managers-with-at-least-5-direct-reports/README.md) | Medium | Solved | 1 | mysql | 2026-10-24 |
 | 577 | [Employee Bonus](../Database/0577-employee-bonus/README.md) | Easy | Solved | 1 | mysql | 2026-10-24 |
-| 584 | [Find Customer Referee](../Database/0584-find-customer-referee/README.md) | Easy | Solved | 1 | mysql | 2026-10-22 |
+| 584 | [Find Customer Referee](../Database/0584-find-customer-referee/README.md) | Easy | Solved | 2 | mysql | 2026-10-22 |
 | 585 | [Investments in 2016](../Database/0585-investments-in-2016/README.md) | Medium | Solved | 1 | mysql | 2026-11-05 |
-| 595 | [Big Countries](../Database/0595-big-countries/README.md) | Easy | Solved | 3 | mysql | 2026-10-22 |
+| 595 | [Big Countries](../Database/0595-big-countries/README.md) | Easy | Solved | 5 | mysql | 2026-10-22 |
 | 596 | [Classes With at Least 5 Students](../Database/0596-classes-with-at-least-5-students/README.md) | Easy | Solved | 1 | mysql | 2026-10-29 |
 | 602 | [Friend Requests II: Who Has the Most Friends](../Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | Medium | Solved | 1 | mysql | 2026-11-04 |
 | 610 | [Triangle Judgement](../Database/0610-triangle-judgement/README.md) | Easy | Solved | 2 | mysql | 2026-10-31 |
@@ -53,7 +53,7 @@
 | 1683 | [Invalid Tweets](../Database/1683-invalid-tweets/README.md) | Easy | Solved | 1 | mysql | 2026-10-22 |
 | 1729 | [Find Followers Count](../Database/1729-find-followers-count/README.md) | Easy | Solved | 1 | mysql | 2026-10-29 |
 | 1731 | [The Number of Employees Which Report to Each Employee](../Database/1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy | Solved | 1 | mysql | 2026-10-30 |
-| 1757 | [Recyclable and Low Fat Products](../Database/1757-recyclable-and-low-fat-products/README.md) | Easy | Solved | 1 | mysql | 2026-10-22 |
+| 1757 | [Recyclable and Low Fat Products](../Database/1757-recyclable-and-low-fat-products/README.md) | Easy | Solved | 2 | mysql | 2026-10-22 |
 | 1789 | [Primary Department for Each Employee](../Database/1789-primary-department-for-each-employee/README.md) | Easy | Solved | 1 | mysql | 2026-10-31 |
 | 1907 | [Count Salary Categories](../Database/1907-count-salary-categories/README.md) | Medium | Solved | 1 | mysql | 2026-11-02 |
 | 1934 | [Confirmation Rate](../Database/1934-confirmation-rate/README.md) | Medium | Solved | 2 | mysql | 2026-10-25 |

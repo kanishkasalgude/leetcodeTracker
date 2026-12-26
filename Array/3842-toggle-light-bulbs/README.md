@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 4 | 2026-02-15 | 2026-02-15 |
+| Easy | Solved | 7 | 2026-02-15 | 2026-02-15 |
 
 **Topics:** Array, Hash Table, Sorting, Simulation
 
@@ -12,12 +12,15 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 13 ms | 37.1 MB | 2026-02-15 |
+| [cpp](solution.cpp) | Accepted | 4 ms | 32.9 MB | 2026-12-26 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-26 | Accepted | cpp | 4 ms | 32.9 MB |
+| 2026-12-26 | Wrong Answer | cpp | - | - |
+| 2026-12-26 | Accepted | cpp | - | - |
 | 2026-02-15 | Accepted | cpp | 13 ms | 37.1 MB |
 | 2026-02-15 | Wrong Answer | cpp | - | - |
 | 2026-02-15 | Wrong Answer | cpp | - | - |
