@@ -31,6 +31,7 @@ Filed under their main topic, but they use this one too.
 | 493 | [Reverse Pairs](../Array/0493-reverse-pairs/README.md) | Array | Hard | Solved |
 | 540 | [Single Element in a Sorted Array](../Array/0540-single-element-in-a-sorted-array/README.md) | Array | Medium | Solved |
 | 704 | [Binary Search](../Array/0704-binary-search/README.md) | Array | Easy | Solved |
+| 744 | [Find Smallest Letter Greater Than Target](../Array/0744-find-smallest-letter-greater-than-target/README.md) | Array | Easy | Solved |
 | 875 | [Koko Eating Bananas](../Array/0875-koko-eating-bananas/README.md) | Array | Medium | Solved |
 | 1004 | [Max Consecutive Ones III](../Array/1004-max-consecutive-ones-iii/README.md) | Array | Medium | Solved |
 | 1011 | [Capacity To Ship Packages Within D Days](../Array/1011-capacity-to-ship-packages-within-d-days/README.md) | Array | Medium | Solved |

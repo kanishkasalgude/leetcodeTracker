@@ -39,6 +39,8 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](../Array/0001-two-sum/README.md) | Array | Easy | Solved |
+| 36 | [Valid Sudoku](../Array/0036-valid-sudoku/README.md) | Array | Medium | Solved |
+| 37 | [Sudoku Solver](../Array/0037-sudoku-solver/README.md) | Array | Hard | Solved |
 | 73 | [Set Matrix Zeroes](../Array/0073-set-matrix-zeroes/README.md) | Array | Medium | Solved |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](../Array/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md) | Array | Medium | Solved |
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](../Array/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) | Array | Medium | Solved |

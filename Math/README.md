@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 16 | 2 | 8 | 10 | 0 |
+| 19 | 17 | 2 | 9 | 10 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | 3789 | [Minimum Cost to Acquire Required Items](../Math/3789-minimum-cost-to-acquire-required-items/README.md) | Medium | Solved | 1 | python | 2026-11-11 |
 | 3870 | [Count Commas in Range](../Math/3870-count-commas-in-range/README.md) | Easy | Solved | 2 | cpp | 2026-09-08 |
 | 3871 | [Count Commas in Range II](../Math/3871-count-commas-in-range-ii/README.md) | Medium | Solved | 2 | cpp | 2026-09-09 |
+| 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 1 | cpp | 2026-12-27 |
 | 3993 | [Maximum Value of an Alternating Sequence](../Math/3993-maximum-value-of-an-alternating-sequence/README.md) | Medium | Attempted | 2 | cpp | - |
 
 ## Also tagged Math

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224916395,
+  "synced_through": 2225883628,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -807,15 +807,17 @@
       "topic": "Array",
       "dir": "Array/0704-binary-search",
       "first_attempt_at": 1765030182,
-      "last_attempt_at": 1769791698,
+      "last_attempt_at": 1798359098,
       "solved_at": 1765030182,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1902199288,"status":"Accepted","lang":"cpp","timestamp":1769791698,"runtime":"0 ms","memory":"31.4 MB"}
+        "cpp": {"file":"solution.cpp","id":2225777945,"status":"Accepted","lang":"cpp","timestamp":1798359098,"runtime":"0 ms","memory":"31.2 MB"}
       },
       "submissions": [
         {"id":1848366219,"status":"Accepted","lang":"cpp","timestamp":1765030182,"runtime":null,"memory":null},
         {"id":1902180981,"status":"Accepted","lang":"cpp","timestamp":1769790696,"runtime":null,"memory":null},
-        {"id":1902199288,"status":"Accepted","lang":"cpp","timestamp":1769791698,"runtime":"0 ms","memory":"31.4 MB"}
+        {"id":1902199288,"status":"Accepted","lang":"cpp","timestamp":1769791698,"runtime":"0 ms","memory":"31.4 MB"},
+        {"id":2225777668,"status":"Wrong Answer","lang":"cpp","timestamp":1798359067,"runtime":null,"memory":null},
+        {"id":2225777945,"status":"Accepted","lang":"cpp","timestamp":1798359098,"runtime":"0 ms","memory":"31.2 MB"}
       ]
     },
     "4sum": {
@@ -1001,15 +1003,16 @@
       "topic": "Array",
       "dir": "Array/0035-search-insert-position",
       "first_attempt_at": 1768841697,
-      "last_attempt_at": 1770568328,
+      "last_attempt_at": 1798359240,
       "solved_at": 1768842020,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1912627644,"status":"Accepted","lang":"cpp","timestamp":1770568328,"runtime":"0 ms","memory":"13.7 MB"}
+        "cpp": {"file":"solution.cpp","id":2225779312,"status":"Accepted","lang":"cpp","timestamp":1798359240,"runtime":"0 ms","memory":"13.5 MB"}
       },
       "submissions": [
         {"id":1890112668,"status":"Wrong Answer","lang":"cpp","timestamp":1768841697,"runtime":null,"memory":null},
         {"id":1890120112,"status":"Accepted","lang":"cpp","timestamp":1768842020,"runtime":null,"memory":null},
-        {"id":1912627644,"status":"Accepted","lang":"cpp","timestamp":1770568328,"runtime":"0 ms","memory":"13.7 MB"}
+        {"id":1912627644,"status":"Accepted","lang":"cpp","timestamp":1770568328,"runtime":"0 ms","memory":"13.7 MB"},
+        {"id":2225779312,"status":"Accepted","lang":"cpp","timestamp":1798359240,"runtime":"0 ms","memory":"13.5 MB"}
       ]
     },
     "reverse-pairs": {
@@ -4103,13 +4106,14 @@
       "topic": "Database",
       "dir": "Database/1148-article-views-i",
       "first_attempt_at": 1792689201,
-      "last_attempt_at": 1792689201,
+      "last_attempt_at": 1798264786,
       "solved_at": 1792689201,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2179029127,"status":"Accepted","lang":"mysql","timestamp":1792689201,"runtime":"626 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2224952714,"status":"Accepted","lang":"mysql","timestamp":1798264786,"runtime":"395 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2179029127,"status":"Accepted","lang":"mysql","timestamp":1792689201,"runtime":"626 ms","memory":"0B"}
+        {"id":2179029127,"status":"Accepted","lang":"mysql","timestamp":1792689201,"runtime":"626 ms","memory":"0B"},
+        {"id":2224952714,"status":"Accepted","lang":"mysql","timestamp":1798264786,"runtime":"395 ms","memory":"0B"}
       ]
     },
     "invalid-tweets": {
@@ -4121,13 +4125,14 @@
       "topic": "Database",
       "dir": "Database/1683-invalid-tweets",
       "first_attempt_at": 1792689307,
-      "last_attempt_at": 1792689307,
+      "last_attempt_at": 1798264858,
       "solved_at": 1792689307,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2179031018,"status":"Accepted","lang":"mysql","timestamp":1792689307,"runtime":"733 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2224953448,"status":"Accepted","lang":"mysql","timestamp":1798264858,"runtime":"521 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2179031018,"status":"Accepted","lang":"mysql","timestamp":1792689307,"runtime":"733 ms","memory":"0B"}
+        {"id":2179031018,"status":"Accepted","lang":"mysql","timestamp":1792689307,"runtime":"733 ms","memory":"0B"},
+        {"id":2224953448,"status":"Accepted","lang":"mysql","timestamp":1798264858,"runtime":"521 ms","memory":"0B"}
       ]
     },
     "product-sales-analysis-i": {
@@ -4139,13 +4144,14 @@
       "topic": "Database",
       "dir": "Database/1068-product-sales-analysis-i",
       "first_attempt_at": 1792753956,
-      "last_attempt_at": 1792753956,
+      "last_attempt_at": 1798357993,
       "solved_at": 1792753956,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2179597524,"status":"Accepted","lang":"mysql","timestamp":1792753956,"runtime":"1363 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2225767799,"status":"Accepted","lang":"mysql","timestamp":1798357993,"runtime":"1079 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2179597524,"status":"Accepted","lang":"mysql","timestamp":1792753956,"runtime":"1363 ms","memory":"0B"}
+        {"id":2179597524,"status":"Accepted","lang":"mysql","timestamp":1792753956,"runtime":"1363 ms","memory":"0B"},
+        {"id":2225767799,"status":"Accepted","lang":"mysql","timestamp":1798357993,"runtime":"1079 ms","memory":"0B"}
       ]
     },
     "customer-who-visited-but-did-not-make-any-transactions": {
@@ -4157,13 +4163,14 @@
       "topic": "Database",
       "dir": "Database/1581-customer-who-visited-but-did-not-make-any-transactions",
       "first_attempt_at": 1792754319,
-      "last_attempt_at": 1792754319,
+      "last_attempt_at": 1798358277,
       "solved_at": 1792754319,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2179600993,"status":"Accepted","lang":"mysql","timestamp":1792754319,"runtime":"1505 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2225770435,"status":"Accepted","lang":"mysql","timestamp":1798358277,"runtime":"2200 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2179600993,"status":"Accepted","lang":"mysql","timestamp":1792754319,"runtime":"1505 ms","memory":"0B"}
+        {"id":2179600993,"status":"Accepted","lang":"mysql","timestamp":1792754319,"runtime":"1505 ms","memory":"0B"},
+        {"id":2225770435,"status":"Accepted","lang":"mysql","timestamp":1798358277,"runtime":"2200 ms","memory":"0B"}
       ]
     },
     "rising-temperature": {
@@ -4175,13 +4182,14 @@
       "topic": "Database",
       "dir": "Database/0197-rising-temperature",
       "first_attempt_at": 1792861152,
-      "last_attempt_at": 1792861152,
+      "last_attempt_at": 1798358667,
       "solved_at": 1792861152,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2180700862,"status":"Accepted","lang":"mysql","timestamp":1792861152,"runtime":"639 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2225774053,"status":"Accepted","lang":"mysql","timestamp":1798358667,"runtime":"320 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2180700862,"status":"Accepted","lang":"mysql","timestamp":1792861152,"runtime":"639 ms","memory":"0B"}
+        {"id":2180700862,"status":"Accepted","lang":"mysql","timestamp":1792861152,"runtime":"639 ms","memory":"0B"},
+        {"id":2225774053,"status":"Accepted","lang":"mysql","timestamp":1798358667,"runtime":"320 ms","memory":"0B"}
       ]
     },
     "average-time-of-process-per-machine": {
@@ -4414,13 +4422,14 @@
       "topic": "Database",
       "dir": "Database/1378-replace-employee-id-with-the-unique-identifier",
       "first_attempt_at": 1793105145,
-      "last_attempt_at": 1793105145,
+      "last_attempt_at": 1798265385,
       "solved_at": 1793105145,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2183072425,"status":"Accepted","lang":"mysql","timestamp":1793105145,"runtime":"1498 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2224959187,"status":"Accepted","lang":"mysql","timestamp":1798265385,"runtime":"979 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2183072425,"status":"Accepted","lang":"mysql","timestamp":1793105145,"runtime":"1498 ms","memory":"0B"}
+        {"id":2183072425,"status":"Accepted","lang":"mysql","timestamp":1793105145,"runtime":"1498 ms","memory":"0B"},
+        {"id":2224959187,"status":"Accepted","lang":"mysql","timestamp":1798265385,"runtime":"979 ms","memory":"0B"}
       ]
     },
     "monthly-transactions-i": {
@@ -5206,14 +5215,15 @@
       "topic": "Array",
       "dir": "Array/0039-combination-sum",
       "first_attempt_at": 1794075836,
-      "last_attempt_at": 1794076073,
+      "last_attempt_at": 1798360692,
       "solved_at": 1794076073,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2191515226,"status":"Accepted","lang":"cpp","timestamp":1794076073,"runtime":"0 ms","memory":"14 MB"}
+        "cpp": {"file":"solution.cpp","id":2225792279,"status":"Accepted","lang":"cpp","timestamp":1798360692,"runtime":"3 ms","memory":"13.9 MB"}
       },
       "submissions": [
         {"id":2191512563,"status":"Compile Error","lang":"cpp","timestamp":1794075836,"runtime":null,"memory":null},
-        {"id":2191515226,"status":"Accepted","lang":"cpp","timestamp":1794076073,"runtime":"0 ms","memory":"14 MB"}
+        {"id":2191515226,"status":"Accepted","lang":"cpp","timestamp":1794076073,"runtime":"0 ms","memory":"14 MB"},
+        {"id":2225792279,"status":"Accepted","lang":"cpp","timestamp":1798360692,"runtime":"3 ms","memory":"13.9 MB"}
       ]
     },
     "combination-sum-ii": {
@@ -5225,13 +5235,14 @@
       "topic": "Array",
       "dir": "Array/0040-combination-sum-ii",
       "first_attempt_at": 1794077888,
-      "last_attempt_at": 1794077888,
+      "last_attempt_at": 1798361591,
       "solved_at": 1794077888,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2191531146,"status":"Accepted","lang":"cpp","timestamp":1794077888,"runtime":"0 ms","memory":"14 MB"}
+        "cpp": {"file":"solution.cpp","id":2225800144,"status":"Accepted","lang":"cpp","timestamp":1798361591,"runtime":"1 ms","memory":"14 MB"}
       },
       "submissions": [
-        {"id":2191531146,"status":"Accepted","lang":"cpp","timestamp":1794077888,"runtime":"0 ms","memory":"14 MB"}
+        {"id":2191531146,"status":"Accepted","lang":"cpp","timestamp":1794077888,"runtime":"0 ms","memory":"14 MB"},
+        {"id":2225800144,"status":"Accepted","lang":"cpp","timestamp":1798361591,"runtime":"1 ms","memory":"14 MB"}
       ]
     },
     "count-servers-that-communicate": {
@@ -6074,6 +6085,78 @@
       "submissions": [
         {"id":2224385026,"status":"Wrong Answer","lang":"cpp","timestamp":1798180630,"runtime":null,"memory":null},
         {"id":2224391470,"status":"Accepted","lang":"cpp","timestamp":1798181313,"runtime":"0 ms","memory":"7.9 MB"}
+      ]
+    },
+    "traffic-signal-color": {
+      "id": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "difficulty": "Easy",
+      "tags": ["Math","String","Simulation"],
+      "topic": "Math",
+      "dir": "Math/3894-traffic-signal-color",
+      "first_attempt_at": 1798358805,
+      "last_attempt_at": 1798358805,
+      "solved_at": 1798358805,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2225775331,"status":"Accepted","lang":"cpp","timestamp":1798358805,"runtime":"0 ms","memory":"7.7 MB"}
+      },
+      "submissions": [
+        {"id":2225775331,"status":"Accepted","lang":"cpp","timestamp":1798358805,"runtime":"0 ms","memory":"7.7 MB"}
+      ]
+    },
+    "find-smallest-letter-greater-than-target": {
+      "id": "744",
+      "title": "Find Smallest Letter Greater Than Target",
+      "slug": "find-smallest-letter-greater-than-target",
+      "difficulty": "Easy",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0744-find-smallest-letter-greater-than-target",
+      "first_attempt_at": 1798359844,
+      "last_attempt_at": 1798359844,
+      "solved_at": 1798359844,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2225784866,"status":"Accepted","lang":"cpp","timestamp":1798359844,"runtime":"0 ms","memory":"19.8 MB"}
+      },
+      "submissions": [
+        {"id":2225784866,"status":"Accepted","lang":"cpp","timestamp":1798359844,"runtime":"0 ms","memory":"19.8 MB"}
+      ]
+    },
+    "sudoku-solver": {
+      "id": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "difficulty": "Hard",
+      "tags": ["Array","Hash Table","Backtracking","Matrix","Algorithm X","Dancing Links"],
+      "topic": "Array",
+      "dir": "Array/0037-sudoku-solver",
+      "first_attempt_at": 1798370266,
+      "last_attempt_at": 1798370266,
+      "solved_at": 1798370266,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2225875781,"status":"Accepted","lang":"cpp","timestamp":1798370266,"runtime":"507 ms","memory":"8.6 MB"}
+      },
+      "submissions": [
+        {"id":2225875781,"status":"Accepted","lang":"cpp","timestamp":1798370266,"runtime":"507 ms","memory":"8.6 MB"}
+      ]
+    },
+    "valid-sudoku": {
+      "id": "36",
+      "title": "Valid Sudoku",
+      "slug": "valid-sudoku",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0036-valid-sudoku",
+      "first_attempt_at": 1798371200,
+      "last_attempt_at": 1798371200,
+      "solved_at": 1798371200,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2225883628,"status":"Accepted","lang":"cpp","timestamp":1798371200,"runtime":"0 ms","memory":"21.7 MB"}
+      },
+      "submissions": [
+        {"id":2225883628,"status":"Accepted","lang":"cpp","timestamp":1798371200,"runtime":"0 ms","memory":"21.7 MB"}
       ]
     }
   }

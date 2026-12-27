@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 151 | 145 | 6 | 41 | 89 | 21 |
+| 154 | 148 | 6 | 42 | 90 | 22 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18,9 +18,11 @@
 | 31 | [Next Permutation](../Array/0031-next-permutation/README.md) | Medium | Solved | 3 | cpp | 2025-10-12 |
 | 33 | [Search in Rotated Sorted Array](../Array/0033-search-in-rotated-sorted-array/README.md) | Medium | Solved | 3 | cpp | 2026-02-13 |
 | 34 | [Find First and Last Position of Element in Sorted Array](../Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Solved | 10 | cpp | 2026-02-13 |
-| 35 | [Search Insert Position](../Array/0035-search-insert-position/README.md) | Easy | Solved | 3 | cpp | 2026-01-19 |
-| 39 | [Combination Sum](../Array/0039-combination-sum/README.md) | Medium | Solved | 2 | cpp | 2026-11-07 |
-| 40 | [Combination Sum II](../Array/0040-combination-sum-ii/README.md) | Medium | Solved | 1 | cpp | 2026-11-08 |
+| 35 | [Search Insert Position](../Array/0035-search-insert-position/README.md) | Easy | Solved | 4 | cpp | 2026-01-19 |
+| 36 | [Valid Sudoku](../Array/0036-valid-sudoku/README.md) | Medium | Solved | 1 | cpp | 2026-12-27 |
+| 37 | [Sudoku Solver](../Array/0037-sudoku-solver/README.md) | Hard | Solved | 1 | cpp | 2026-12-27 |
+| 39 | [Combination Sum](../Array/0039-combination-sum/README.md) | Medium | Solved | 3 | cpp | 2026-11-07 |
+| 40 | [Combination Sum II](../Array/0040-combination-sum-ii/README.md) | Medium | Solved | 2 | cpp | 2026-11-08 |
 | 42 | [Trapping Rain Water](../Array/0042-trapping-rain-water/README.md) | Hard | Solved | 1 | cpp | 2026-07-21 |
 | 46 | [Permutations](../Array/0046-permutations/README.md) | Medium | Solved | 2 | cpp | 2026-11-12 |
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Medium | Solved | 1 | cpp | 2025-10-19 |
@@ -73,9 +75,10 @@
 | 554 | [Brick Wall](../Array/0554-brick-wall/README.md) | Medium | Solved | 4 | cpp | 2026-10-21 |
 | 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Medium | Solved | 1 | cpp | 2025-10-14 |
 | 630 | [Course Schedule III](../Array/0630-course-schedule-iii/README.md) | Hard | Solved | 1 | cpp | 2026-10-19 |
-| 704 | [Binary Search](../Array/0704-binary-search/README.md) | Easy | Solved | 3 | cpp | 2025-12-06 |
+| 704 | [Binary Search](../Array/0704-binary-search/README.md) | Easy | Solved | 5 | cpp | 2025-12-06 |
 | 733 | [Flood Fill](../Array/0733-flood-fill/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |
 | 735 | [Asteroid Collision](../Array/0735-asteroid-collision/README.md) | Medium | Solved | 1 | cpp | 2026-07-25 |
+| 744 | [Find Smallest Letter Greater Than Target](../Array/0744-find-smallest-letter-greater-than-target/README.md) | Easy | Solved | 1 | cpp | 2026-12-27 |
 | 773 | [Sliding Puzzle](../Array/0773-sliding-puzzle/README.md) | Hard | Solved | 1 | python | 2026-11-18 |
 | 860 | [Lemonade Change](../Array/0860-lemonade-change/README.md) | Easy | Solved | 1 | cpp | 2026-11-14 |
 | 875 | [Koko Eating Bananas](../Array/0875-koko-eating-bananas/README.md) | Medium | Solved | 4 | cpp | 2026-03-15 |

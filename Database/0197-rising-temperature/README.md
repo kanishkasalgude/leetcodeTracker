@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 1 | 2026-10-24 | 2026-10-24 |
+| Easy | Solved | 2 | 2026-10-24 | 2026-10-24 |
 
 **Topics:** Database
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [mysql](solution.sql) | Accepted | 639 ms | 0B | 2026-10-24 |
+| [mysql](solution.sql) | Accepted | 320 ms | 0B | 2026-12-27 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | Accepted | mysql | 320 ms | 0B |
 | 2026-10-24 | Accepted | mysql | 639 ms | 0B |
 
 ## Problem
@@ -42,7 +43,7 @@ This table contains information about the temperature on a certain day.
 
 <p>&nbsp;</p>
 
-<p>Write a solution to find all dates&#39; <code>id</code> with higher temperatures compared to its previous dates (yesterday).</p>
+<p>Write a solution to find all dates&#39; <code>id</code> with higher temperatures compared to its previous calendar dates (yesterday).</p>
 
 <p>Return the result table in <strong>any order</strong>.</p>
 

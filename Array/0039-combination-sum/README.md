@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 2 | 2026-11-07 | 2026-11-07 |
+| Medium | Solved | 3 | 2026-11-07 | 2026-11-07 |
 
 **Topics:** Array, Backtracking
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 0 ms | 14 MB | 2026-11-07 |
+| [cpp](solution.cpp) | Accepted | 3 ms | 13.9 MB | 2026-12-27 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | Accepted | cpp | 3 ms | 13.9 MB |
 | 2026-11-07 | Accepted | cpp | 0 ms | 14 MB |
 | 2026-11-07 | Compile Error | cpp | - | - |
 

@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 3 | 2026-01-19 | 2026-01-19 |
+| Easy | Solved | 4 | 2026-01-19 | 2026-01-19 |
 
 **Topics:** Array, Binary Search
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 0 ms | 13.7 MB | 2026-02-08 |
+| [cpp](solution.cpp) | Accepted | 0 ms | 13.5 MB | 2026-12-27 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | Accepted | cpp | 0 ms | 13.5 MB |
 | 2026-02-08 | Accepted | cpp | 0 ms | 13.7 MB |
 | 2026-01-19 | Accepted | cpp | - | - |
 | 2026-01-19 | Wrong Answer | cpp | - | - |

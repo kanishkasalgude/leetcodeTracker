@@ -61,6 +61,7 @@ Filed under their main topic, but they use this one too.
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](../Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Hash Table | Easy | Solved |
 | 3844 | [Longest Almost-Palindromic Substring](../Two-Pointers/3844-longest-almost-palindromic-substring/README.md) | Two Pointers | Medium | Attempted |
 | 3884 | [First Matching Character From Both Ends](../Two-Pointers/3884-first-matching-character-from-both-ends/README.md) | Two Pointers | Easy | Solved |
+| 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Math | Easy | Solved |
 | 3992 | [Rearrange String to Avoid Character Pair](../Two-Pointers/3992-rearrange-string-to-avoid-character-pair/README.md) | Two Pointers | Easy | Solved |
 | 3998 | [Transform Binary String Using Subsequence Sort](../Array/3998-transform-binary-string-using-subsequence-sort/README.md) | Array | Medium | Attempted |
 | 4036 | [Lexicographically Largest String After Pair Transformations](../Array/4036-lexicographically-largest-string-after-pair-transformations/README.md) | Array | Medium | Solved |
