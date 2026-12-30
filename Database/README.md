@@ -16,7 +16,7 @@
 | 197 | [Rising Temperature](../Database/0197-rising-temperature/README.md) | Easy | Solved | 2 | mysql | 2026-10-24 |
 | 550 | [Game Play Analysis IV](../Database/0550-game-play-analysis-iv/README.md) | Medium | Solved | 1 | mysql | 2026-10-28 |
 | 570 | [Managers with at Least 5 Direct Reports](../Database/0570-managers-with-at-least-5-direct-reports/README.md) | Medium | Solved | 1 | mysql | 2026-10-24 |
-| 577 | [Employee Bonus](../Database/0577-employee-bonus/README.md) | Easy | Solved | 1 | mysql | 2026-10-24 |
+| 577 | [Employee Bonus](../Database/0577-employee-bonus/README.md) | Easy | Solved | 2 | mysql | 2026-10-24 |
 | 584 | [Find Customer Referee](../Database/0584-find-customer-referee/README.md) | Easy | Solved | 2 | mysql | 2026-10-22 |
 | 585 | [Investments in 2016](../Database/0585-investments-in-2016/README.md) | Medium | Solved | 1 | mysql | 2026-11-05 |
 | 595 | [Big Countries](../Database/0595-big-countries/README.md) | Easy | Solved | 5 | mysql | 2026-10-22 |
@@ -24,7 +24,7 @@
 | 602 | [Friend Requests II: Who Has the Most Friends](../Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | Medium | Solved | 1 | mysql | 2026-11-04 |
 | 610 | [Triangle Judgement](../Database/0610-triangle-judgement/README.md) | Easy | Solved | 2 | mysql | 2026-10-31 |
 | 619 | [Biggest Single Number](../Database/0619-biggest-single-number/README.md) | Easy | Solved | 1 | mysql | 2026-10-29 |
-| 620 | [Not Boring Movies](../Database/0620-not-boring-movies/README.md) | Easy | Solved | 3 | mysql | 2026-10-24 |
+| 620 | [Not Boring Movies](../Database/0620-not-boring-movies/README.md) | Easy | Solved | 4 | mysql | 2026-10-24 |
 | 626 | [Exchange Seats](../Database/0626-exchange-seats/README.md) | Medium | Solved | 1 | mysql | 2026-11-02 |
 | 1045 | [Customers Who Bought All Products](../Database/1045-customers-who-bought-all-products/README.md) | Medium | Solved | 1 | mysql | 2026-10-29 |
 | 1068 | [Product Sales Analysis I](../Database/1068-product-sales-analysis-i/README.md) | Easy | Solved | 2 | mysql | 2026-10-23 |
@@ -48,7 +48,7 @@
 | 1527 | [Patients With a Condition](../Database/1527-patients-with-a-condition/README.md) | Easy | Solved | 4 | mysql | 2026-11-05 |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](../Database/1581-customer-who-visited-but-did-not-make-any-transactions/README.md) | Easy | Solved | 2 | mysql | 2026-10-23 |
 | 1633 | [Percentage of Users Attended a Contest](../Database/1633-percentage-of-users-attended-a-contest/README.md) | Easy | Solved | 1 | mysql | 2026-10-25 |
-| 1661 | [Average Time of Process per Machine](../Database/1661-average-time-of-process-per-machine/README.md) | Easy | Solved | 1 | mysql | 2026-10-24 |
+| 1661 | [Average Time of Process per Machine](../Database/1661-average-time-of-process-per-machine/README.md) | Easy | Solved | 2 | mysql | 2026-10-24 |
 | 1667 | [Fix Names in a Table](../Database/1667-fix-names-in-a-table/README.md) | Easy | Solved | 1 | mysql | 2026-11-05 |
 | 1683 | [Invalid Tweets](../Database/1683-invalid-tweets/README.md) | Easy | Solved | 2 | mysql | 2026-10-22 |
 | 1729 | [Find Followers Count](../Database/1729-find-followers-count/README.md) | Easy | Solved | 1 | mysql | 2026-10-29 |

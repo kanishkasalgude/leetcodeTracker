@@ -48,12 +48,15 @@ Filed under their main topic, but they use this one too.
 | 389 | [Find the Difference](../Hash-Table/0389-find-the-difference/README.md) | Hash Table | Easy | Solved |
 | 424 | [Longest Repeating Character Replacement](../Hash-Table/0424-longest-repeating-character-replacement/README.md) | Hash Table | Medium | Solved |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Hash Table | Medium | Solved |
+| 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Math | Easy | Solved |
 | 1189 | [Maximum Number of Balloons](../Hash-Table/1189-maximum-number-of-balloons/README.md) | Hash Table | Easy | Solved |
 | 1202 | [Smallest String With Swaps](../Array/1202-smallest-string-with-swaps/README.md) | Array | Medium | Solved |
 | 1358 | [Number of Substrings Containing All Three Characters](../Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | Hash Table | Medium | Solved |
+| 1768 | [Merge Strings Alternately](../Two-Pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | Solved |
 | 1781 | [Sum of Beauty of All Substrings](../Hash-Table/1781-sum-of-beauty-of-all-substrings/README.md) | Hash Table | Medium | Solved |
 | 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Math | Easy | Solved |
 | 1967 | [Number of Strings That Appear as Substrings in Word](../Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Array | Easy | Solved |
+| 2053 | [Kth Distinct String in an Array](../Array/2053-kth-distinct-string-in-an-array/README.md) | Array | Easy | Solved |
 | 2262 | [Total Appeal of A String](../Hash-Table/2262-total-appeal-of-a-string/README.md) | Hash Table | Hard | Solved |
 | 2301 | [Match Substring After Replacement](../Array/2301-match-substring-after-replacement/README.md) | Array | Hard | Solved |
 | 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](../Two-Pointers/2472-maximum-number-of-non-overlapping-palindrome-substrings/README.md) | Two Pointers | Hard | Solved |

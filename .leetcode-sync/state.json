@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2225883628,
+  "synced_through": 2227988310,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -422,13 +422,14 @@
       "topic": "Array",
       "dir": "Array/0026-remove-duplicates-from-sorted-array",
       "first_attempt_at": 1758548497,
-      "last_attempt_at": 1758548497,
+      "last_attempt_at": 1798617955,
       "solved_at": 1758548497,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1779120510,"status":"Accepted","lang":"cpp","timestamp":1758548497,"runtime":"0 ms","memory":"22.6 MB"}
+        "cpp": {"file":"solution.cpp","id":2227988310,"status":"Accepted","lang":"cpp","timestamp":1798617955,"runtime":"0 ms","memory":"22.6 MB"}
       },
       "submissions": [
-        {"id":1779120510,"status":"Accepted","lang":"cpp","timestamp":1758548497,"runtime":"0 ms","memory":"22.6 MB"}
+        {"id":1779120510,"status":"Accepted","lang":"cpp","timestamp":1758548497,"runtime":"0 ms","memory":"22.6 MB"},
+        {"id":2227988310,"status":"Accepted","lang":"cpp","timestamp":1798617955,"runtime":"0 ms","memory":"22.6 MB"}
       ]
     },
     "rotate-array": {
@@ -943,13 +944,14 @@
       "topic": "Array",
       "dir": "Array/0088-merge-sorted-array",
       "first_attempt_at": 1768397120,
-      "last_attempt_at": 1768397120,
+      "last_attempt_at": 1798438828,
       "solved_at": 1768397120,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1884832385,"status":"Accepted","lang":"cpp","timestamp":1768397120,"runtime":"0 ms","memory":"12.5 MB"}
+        "cpp": {"file":"solution.cpp","id":2226386965,"status":"Accepted","lang":"cpp","timestamp":1798438828,"runtime":"0 ms","memory":"12.3 MB"}
       },
       "submissions": [
-        {"id":1884832385,"status":"Accepted","lang":"cpp","timestamp":1768397120,"runtime":"0 ms","memory":"12.5 MB"}
+        {"id":1884832385,"status":"Accepted","lang":"cpp","timestamp":1768397120,"runtime":"0 ms","memory":"12.5 MB"},
+        {"id":2226386965,"status":"Accepted","lang":"cpp","timestamp":1798438828,"runtime":"0 ms","memory":"12.3 MB"}
       ]
     },
     "maximum-depth-of-binary-tree": {
@@ -1373,13 +1375,14 @@
       "topic": "Array",
       "dir": "Array/0027-remove-element",
       "first_attempt_at": 1769874818,
-      "last_attempt_at": 1769874818,
+      "last_attempt_at": 1798563201,
       "solved_at": 1769874818,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1903306250,"status":"Accepted","lang":"cpp","timestamp":1769874818,"runtime":"0 ms","memory":"11.6 MB"}
+        "cpp": {"file":"solution.cpp","id":2227581510,"status":"Accepted","lang":"cpp","timestamp":1798563201,"runtime":"0 ms","memory":"11.7 MB"}
       },
       "submissions": [
-        {"id":1903306250,"status":"Accepted","lang":"cpp","timestamp":1769874818,"runtime":"0 ms","memory":"11.6 MB"}
+        {"id":1903306250,"status":"Accepted","lang":"cpp","timestamp":1769874818,"runtime":"0 ms","memory":"11.6 MB"},
+        {"id":2227581510,"status":"Accepted","lang":"cpp","timestamp":1798563201,"runtime":"0 ms","memory":"11.7 MB"}
       ]
     },
     "divide-an-array-into-subarrays-with-minimum-cost-i": {
@@ -1409,10 +1412,10 @@
       "topic": "Array",
       "dir": "Array/0034-find-first-and-last-position-of-element-in-sorted-array",
       "first_attempt_at": 1770572653,
-      "last_attempt_at": 1770975440,
+      "last_attempt_at": 1798437285,
       "solved_at": 1770975440,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1917857148,"status":"Accepted","lang":"cpp","timestamp":1770975440,"runtime":"0 ms","memory":"17.5 MB"}
+        "cpp": {"file":"solution.cpp","id":2226368762,"status":"Accepted","lang":"cpp","timestamp":1798437285,"runtime":"0 ms","memory":"17.6 MB"}
       },
       "submissions": [
         {"id":1912707744,"status":"Wrong Answer","lang":"cpp","timestamp":1770572653,"runtime":null,"memory":null},
@@ -1424,7 +1427,9 @@
         {"id":1917849812,"status":"Runtime Error","lang":"cpp","timestamp":1770974869,"runtime":null,"memory":null},
         {"id":1917850940,"status":"Runtime Error","lang":"cpp","timestamp":1770974951,"runtime":null,"memory":null},
         {"id":1917851782,"status":"Runtime Error","lang":"cpp","timestamp":1770975011,"runtime":null,"memory":null},
-        {"id":1917857148,"status":"Accepted","lang":"cpp","timestamp":1770975440,"runtime":"0 ms","memory":"17.5 MB"}
+        {"id":1917857148,"status":"Accepted","lang":"cpp","timestamp":1770975440,"runtime":"0 ms","memory":"17.5 MB"},
+        {"id":2226363459,"status":"Restrictions Failed","lang":"cpp","timestamp":1798436817,"runtime":null,"memory":null},
+        {"id":2226368762,"status":"Accepted","lang":"cpp","timestamp":1798437285,"runtime":"0 ms","memory":"17.6 MB"}
       ]
     },
     "search-in-rotated-sorted-array": {
@@ -4201,13 +4206,14 @@
       "topic": "Database",
       "dir": "Database/1661-average-time-of-process-per-machine",
       "first_attempt_at": 1792861760,
-      "last_attempt_at": 1792861760,
+      "last_attempt_at": 1798459815,
       "solved_at": 1792861760,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2180709640,"status":"Accepted","lang":"mysql","timestamp":1792861760,"runtime":"295 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2226611935,"status":"Accepted","lang":"mysql","timestamp":1798459815,"runtime":"218 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2180709640,"status":"Accepted","lang":"mysql","timestamp":1792861760,"runtime":"295 ms","memory":"0B"}
+        {"id":2180709640,"status":"Accepted","lang":"mysql","timestamp":1792861760,"runtime":"295 ms","memory":"0B"},
+        {"id":2226611935,"status":"Accepted","lang":"mysql","timestamp":1798459815,"runtime":"218 ms","memory":"0B"}
       ]
     },
     "employee-bonus": {
@@ -4219,13 +4225,14 @@
       "topic": "Database",
       "dir": "Database/0577-employee-bonus",
       "first_attempt_at": 1792861996,
-      "last_attempt_at": 1792861996,
+      "last_attempt_at": 1798459960,
       "solved_at": 1792861996,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2180713092,"status":"Accepted","lang":"mysql","timestamp":1792861996,"runtime":"1291 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2226613273,"status":"Accepted","lang":"mysql","timestamp":1798459960,"runtime":"764 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2180713092,"status":"Accepted","lang":"mysql","timestamp":1792861996,"runtime":"1291 ms","memory":"0B"}
+        {"id":2180713092,"status":"Accepted","lang":"mysql","timestamp":1792861996,"runtime":"1291 ms","memory":"0B"},
+        {"id":2226613273,"status":"Accepted","lang":"mysql","timestamp":1798459960,"runtime":"764 ms","memory":"0B"}
       ]
     },
     "students-and-examinations": {
@@ -4273,15 +4280,16 @@
       "topic": "Database",
       "dir": "Database/0620-not-boring-movies",
       "first_attempt_at": 1792865243,
-      "last_attempt_at": 1792865332,
+      "last_attempt_at": 1798459268,
       "solved_at": 1792865243,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2180762854,"status":"Accepted","lang":"mysql","timestamp":1792865332,"runtime":"341 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2226607112,"status":"Accepted","lang":"mysql","timestamp":1798459268,"runtime":"225 ms","memory":"0B"}
       },
       "submissions": [
         {"id":2180761447,"status":"Accepted","lang":"mysql","timestamp":1792865243,"runtime":null,"memory":null},
         {"id":2180762558,"status":"Runtime Error","lang":"mysql","timestamp":1792865314,"runtime":null,"memory":null},
-        {"id":2180762854,"status":"Accepted","lang":"mysql","timestamp":1792865332,"runtime":"341 ms","memory":"0B"}
+        {"id":2180762854,"status":"Accepted","lang":"mysql","timestamp":1792865332,"runtime":"341 ms","memory":"0B"},
+        {"id":2226607112,"status":"Accepted","lang":"mysql","timestamp":1798459268,"runtime":"225 ms","memory":"0B"}
       ]
     },
     "confirmation-rate": {
@@ -6157,6 +6165,114 @@
       },
       "submissions": [
         {"id":2225883628,"status":"Accepted","lang":"cpp","timestamp":1798371200,"runtime":"0 ms","memory":"21.7 MB"}
+      ]
+    },
+    "merge-strings-alternately": {
+      "id": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/1768-merge-strings-alternately",
+      "first_attempt_at": 1798376458,
+      "last_attempt_at": 1798376458,
+      "solved_at": 1798376458,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2225931611,"status":"Accepted","lang":"cpp","timestamp":1798376458,"runtime":"6 ms","memory":"9.7 MB"}
+      },
+      "submissions": [
+        {"id":2225931611,"status":"Accepted","lang":"cpp","timestamp":1798376458,"runtime":"6 ms","memory":"9.7 MB"}
+      ]
+    },
+    "count-negative-numbers-in-a-sorted-matrix": {
+      "id": "1351",
+      "title": "Count Negative Numbers in a Sorted Matrix",
+      "slug": "count-negative-numbers-in-a-sorted-matrix",
+      "difficulty": "Easy",
+      "tags": ["Array","Binary Search","Matrix"],
+      "topic": "Array",
+      "dir": "Array/1351-count-negative-numbers-in-a-sorted-matrix",
+      "first_attempt_at": 1798436159,
+      "last_attempt_at": 1798436159,
+      "solved_at": 1798436159,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2226356250,"status":"Accepted","lang":"cpp","timestamp":1798436159,"runtime":"0 ms","memory":"14.2 MB"}
+      },
+      "submissions": [
+        {"id":2226356250,"status":"Accepted","lang":"cpp","timestamp":1798436159,"runtime":"0 ms","memory":"14.2 MB"}
+      ]
+    },
+    "find-right-interval": {
+      "id": "436",
+      "title": "Find Right Interval",
+      "slug": "find-right-interval",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0436-find-right-interval",
+      "first_attempt_at": 1798438316,
+      "last_attempt_at": 1798438316,
+      "solved_at": 1798438316,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2226380826,"status":"Accepted","lang":"cpp","timestamp":1798438316,"runtime":"6 ms","memory":"29.4 MB"}
+      },
+      "submissions": [
+        {"id":2226380826,"status":"Accepted","lang":"cpp","timestamp":1798438316,"runtime":"6 ms","memory":"29.4 MB"}
+      ]
+    },
+    "greatest-common-divisor-of-strings": {
+      "id": "1071",
+      "title": "Greatest Common Divisor of Strings",
+      "slug": "greatest-common-divisor-of-strings",
+      "difficulty": "Easy",
+      "tags": ["Math","String","Euclidean Algorithm","Greatest Common Divisor"],
+      "topic": "Math",
+      "dir": "Math/1071-greatest-common-divisor-of-strings",
+      "first_attempt_at": 1798458907,
+      "last_attempt_at": 1798458907,
+      "solved_at": 1798458907,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2226603903,"status":"Accepted","lang":"cpp","timestamp":1798458907,"runtime":"0 ms","memory":"9.8 MB"}
+      },
+      "submissions": [
+        {"id":2226603903,"status":"Accepted","lang":"cpp","timestamp":1798458907,"runtime":"0 ms","memory":"9.8 MB"}
+      ]
+    },
+    "kids-with-the-greatest-number-of-candies": {
+      "id": "1431",
+      "title": "Kids With the Greatest Number of Candies",
+      "slug": "kids-with-the-greatest-number-of-candies",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/1431-kids-with-the-greatest-number-of-candies",
+      "first_attempt_at": 1798562831,
+      "last_attempt_at": 1798562831,
+      "solved_at": 1798562831,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227576354,"status":"Accepted","lang":"cpp","timestamp":1798562831,"runtime":"0 ms","memory":"12.5 MB"}
+      },
+      "submissions": [
+        {"id":2227576354,"status":"Accepted","lang":"cpp","timestamp":1798562831,"runtime":"0 ms","memory":"12.5 MB"}
+      ]
+    },
+    "kth-distinct-string-in-an-array": {
+      "id": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","String","Counting"],
+      "topic": "Array",
+      "dir": "Array/2053-kth-distinct-string-in-an-array",
+      "first_attempt_at": 1798617252,
+      "last_attempt_at": 1798617252,
+      "solved_at": 1798617252,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227981774,"status":"Accepted","lang":"cpp","timestamp":1798617252,"runtime":"6 ms","memory":"17.6 MB"}
+      },
+      "submissions": [
+        {"id":2227981774,"status":"Accepted","lang":"cpp","timestamp":1798617252,"runtime":"6 ms","memory":"17.6 MB"}
       ]
     }
   }

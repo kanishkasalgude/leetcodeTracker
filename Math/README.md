@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 19 | 17 | 2 | 9 | 10 | 0 |
+| 20 | 18 | 2 | 10 | 10 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | 319 | [Bulb Switcher](../Math/0319-bulb-switcher/README.md) | Medium | Solved | 1 | cpp | 2026-12-24 |
 | 672 | [Bulb Switcher II](../Math/0672-bulb-switcher-ii/README.md) | Medium | Solved | 2 | cpp | 2026-12-25 |
 | 836 | [Rectangle Overlap](../Math/0836-rectangle-overlap/README.md) | Easy | Solved | 1 | cpp | 2026-09-14 |
+| 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Easy | Solved | 1 | cpp | 2026-12-28 |
 | 1201 | [Ugly Number III](../Math/1201-ugly-number-iii/README.md) | Medium | Solved | 1 | cpp | 2026-12-01 |
 | 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-06-15 |
 | 1922 | [Count Good Numbers](../Math/1922-count-good-numbers/README.md) | Medium | Solved | 3 | cpp | 2026-08-19 |

@@ -28,6 +28,7 @@ Filed under their main topic, but they use this one too.
 | 240 | [Search a 2D Matrix II](../Array/0240-search-a-2d-matrix-ii/README.md) | Array | Medium | Solved |
 | 268 | [Missing Number](../Array/0268-missing-number/README.md) | Array | Easy | Solved |
 | 410 | [Split Array Largest Sum](../Array/0410-split-array-largest-sum/README.md) | Array | Hard | Solved |
+| 436 | [Find Right Interval](../Array/0436-find-right-interval/README.md) | Array | Medium | Solved |
 | 493 | [Reverse Pairs](../Array/0493-reverse-pairs/README.md) | Array | Hard | Solved |
 | 540 | [Single Element in a Sorted Array](../Array/0540-single-element-in-a-sorted-array/README.md) | Array | Medium | Solved |
 | 704 | [Binary Search](../Array/0704-binary-search/README.md) | Array | Easy | Solved |
@@ -37,6 +38,7 @@ Filed under their main topic, but they use this one too.
 | 1011 | [Capacity To Ship Packages Within D Days](../Array/1011-capacity-to-ship-packages-within-d-days/README.md) | Array | Medium | Solved |
 | 1201 | [Ugly Number III](../Math/1201-ugly-number-iii/README.md) | Math | Medium | Solved |
 | 1283 | [Find the Smallest Divisor Given a Threshold](../Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | Array | Medium | Solved |
+| 1351 | [Count Negative Numbers in a Sorted Matrix](../Array/1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array | Easy | Solved |
 | 1385 | [Find the Distance Value Between Two Arrays](../Array/1385-find-the-distance-value-between-two-arrays/README.md) | Array | Easy | Solved |
 | 1482 | [Minimum Number of Days to Make m Bouquets](../Array/1482-minimum-number-of-days-to-make-m-bouquets/README.md) | Array | Medium | Solved |
 | 1539 | [Kth Missing Positive Number](../Array/1539-kth-missing-positive-number/README.md) | Array | Easy | Solved |

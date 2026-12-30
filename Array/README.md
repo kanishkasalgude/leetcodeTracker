@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 154 | 148 | 6 | 42 | 90 | 22 |
+| 158 | 152 | 6 | 45 | 91 | 22 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,11 +13,11 @@
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Easy | Solved | 1 | cpp | 2026-06-15 |
 | 15 | [3Sum](../Array/0015-3sum/README.md) | Medium | Solved | 1 | cpp | 2025-10-30 |
 | 18 | [4Sum](../Array/0018-4sum/README.md) | Medium | Solved | 1 | cpp | 2026-01-08 |
-| 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 1 | cpp | 2025-09-22 |
-| 27 | [Remove Element](../Array/0027-remove-element/README.md) | Easy | Solved | 1 | cpp | 2026-01-31 |
+| 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 2 | cpp | 2025-09-22 |
+| 27 | [Remove Element](../Array/0027-remove-element/README.md) | Easy | Solved | 2 | cpp | 2026-01-31 |
 | 31 | [Next Permutation](../Array/0031-next-permutation/README.md) | Medium | Solved | 3 | cpp | 2025-10-12 |
 | 33 | [Search in Rotated Sorted Array](../Array/0033-search-in-rotated-sorted-array/README.md) | Medium | Solved | 3 | cpp | 2026-02-13 |
-| 34 | [Find First and Last Position of Element in Sorted Array](../Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Solved | 10 | cpp | 2026-02-13 |
+| 34 | [Find First and Last Position of Element in Sorted Array](../Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Solved | 12 | cpp | 2026-02-13 |
 | 35 | [Search Insert Position](../Array/0035-search-insert-position/README.md) | Easy | Solved | 4 | cpp | 2026-01-19 |
 | 36 | [Valid Sudoku](../Array/0036-valid-sudoku/README.md) | Medium | Solved | 1 | cpp | 2026-12-27 |
 | 37 | [Sudoku Solver](../Array/0037-sudoku-solver/README.md) | Hard | Solved | 1 | cpp | 2026-12-27 |
@@ -38,7 +38,7 @@
 | 81 | [Search in Rotated Sorted Array II](../Array/0081-search-in-rotated-sorted-array-ii/README.md) | Medium | Solved | 3 | cpp | 2026-02-13 |
 | 84 | [Largest Rectangle in Histogram](../Array/0084-largest-rectangle-in-histogram/README.md) | Hard | Solved | 1 | cpp | 2026-07-27 |
 | 85 | [Maximal Rectangle](../Array/0085-maximal-rectangle/README.md) | Hard | Solved | 1 | cpp | 2026-07-31 |
-| 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Easy | Solved | 1 | cpp | 2026-01-14 |
+| 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Easy | Solved | 2 | cpp | 2026-01-14 |
 | 90 | [Subsets II](../Array/0090-subsets-ii/README.md) | Medium | Solved | 1 | cpp | 2026-11-08 |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](../Array/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md) | Medium | Solved | 1 | java | 2026-01-27 |
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](../Array/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) | Medium | Solved | 1 | java | 2026-01-27 |
@@ -63,6 +63,7 @@
 | 268 | [Missing Number](../Array/0268-missing-number/README.md) | Easy | Solved | 1 | cpp | 2025-09-25 |
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Easy | Solved | 2 | cpp, python | 2025-09-23 |
 | 410 | [Split Array Largest Sum](../Array/0410-split-array-largest-sum/README.md) | Hard | Solved | 1 | cpp | 2026-06-04 |
+| 436 | [Find Right Interval](../Array/0436-find-right-interval/README.md) | Medium | Solved | 1 | cpp | 2026-12-28 |
 | 453 | [Minimum Moves to Equal Array Elements](../Array/0453-minimum-moves-to-equal-array-elements/README.md) | Medium | Solved | 1 | python3 | 2026-11-01 |
 | 455 | [Assign Cookies](../Array/0455-assign-cookies/README.md) | Easy | Solved | 1 | cpp | 2026-11-13 |
 | 462 | [Minimum Moves to Equal Array Elements II](../Array/0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium | Solved | 1 | python3 | 2026-11-02 |
@@ -95,10 +96,12 @@
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Medium | Solved | 1 | cpp | 2026-09-13 |
 | 1267 | [Count Servers that Communicate](../Array/1267-count-servers-that-communicate/README.md) | Medium | Solved | 1 | cpp | 2026-11-08 |
 | 1283 | [Find the Smallest Divisor Given a Threshold](../Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | Medium | Solved | 1 | cpp | 2026-03-21 |
+| 1351 | [Count Negative Numbers in a Sorted Matrix](../Array/1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy | Solved | 1 | cpp | 2026-12-28 |
 | 1352 | [Product of the Last K Numbers](../Array/1352-product-of-the-last-k-numbers/README.md) | Medium | Solved | 1 | cpp | 2026-11-23 |
 | 1357 | [Apply Discount Every n Orders](../Array/1357-apply-discount-every-n-orders/README.md) | Medium | Solved | 2 | cpp | 2026-11-30 |
 | 1385 | [Find the Distance Value Between Two Arrays](../Array/1385-find-the-distance-value-between-two-arrays/README.md) | Easy | Solved | 1 | cpp | 2026-11-05 |
 | 1423 | [Maximum Points You Can Obtain from Cards](../Array/1423-maximum-points-you-can-obtain-from-cards/README.md) | Medium | Solved | 2 | cpp | 2026-09-13 |
+| 1431 | [Kids With the Greatest Number of Candies](../Array/1431-kids-with-the-greatest-number-of-candies/README.md) | Easy | Solved | 1 | cpp | 2026-12-29 |
 | 1470 | [Shuffle the Array](../Array/1470-shuffle-the-array/README.md) | Easy | Solved | 1 | cpp | 2026-04-21 |
 | 1480 | [Running Sum of 1d Array](../Array/1480-running-sum-of-1d-array/README.md) | Easy | Solved | 1 | cpp | 2026-04-21 |
 | 1482 | [Minimum Number of Days to Make m Bouquets](../Array/1482-minimum-number-of-days-to-make-m-bouquets/README.md) | Medium | Solved | 2 | cpp | 2026-03-21 |
@@ -118,6 +121,7 @@
 | 1901 | [Find a Peak Element II](../Array/1901-find-a-peak-element-ii/README.md) | Medium | Solved | 3 | cpp | 2026-06-07 |
 | 1967 | [Number of Strings That Appear as Substrings in Word](../Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Easy | Solved | 2 | cpp | 2026-11-22 |
 | 1992 | [Find All Groups of Farmland](../Array/1992-find-all-groups-of-farmland/README.md) | Medium | Solved | 1 | python | 2026-12-15 |
+| 2053 | [Kth Distinct String in an Array](../Array/2053-kth-distinct-string-in-an-array/README.md) | Easy | Solved | 1 | cpp | 2026-12-30 |
 | 2089 | [Find Target Indices After Sorting Array](../Array/2089-find-target-indices-after-sorting-array/README.md) | Easy | Solved | 1 | cpp | 2026-10-19 |
 | 2097 | [Valid Arrangement of Pairs](../Array/2097-valid-arrangement-of-pairs/README.md) | Hard | Solved | 1 | cpp | 2026-12-06 |
 | 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Medium | Solved | 2 | cpp, python | 2026-07-27 |

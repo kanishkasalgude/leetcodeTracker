@@ -1,26 +1,15 @@
 class Solution {
 public:
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
-        int left = 0; int right = 0; int index = 0;
-        vector<int>temp = nums1;
-        while(left<m && right<n){
-            if(temp[left]<=nums2[right]){
-                nums1[index] = temp[left];
-                left++;index++;
+        int i = m-1;
+        int j = n-1;
+        int k = m+n-1;
+        while(j>=0){
+            if(i>=0 && nums1[i] > nums2[j]){
+                nums1[k--] = nums1[i--];
             }else{
-                nums1[index] = nums2[right];
-                right++; index++;
+                nums1[k--] = nums2[j--];
             }
-        }
-        while(left<m){
-            nums1[index] = temp[left];
-            left++;
-            index++;
-        }
-        while(right<n){
-            nums1[index] = nums2[right];
-            right++;
-            index++;
         }
     }
 };

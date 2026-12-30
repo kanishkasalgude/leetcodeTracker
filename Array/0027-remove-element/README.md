@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 1 | 2026-01-31 | 2026-01-31 |
+| Easy | Solved | 2 | 2026-01-31 | 2026-01-31 |
 
 **Topics:** Array, Two Pointers
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 0 ms | 11.6 MB | 2026-01-31 |
+| [cpp](solution.cpp) | Accepted | 0 ms | 11.7 MB | 2026-12-29 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | Accepted | cpp | 0 ms | 11.7 MB |
 | 2026-01-31 | Accepted | cpp | 0 ms | 11.6 MB |
 
 ## Problem
