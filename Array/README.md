@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 158 | 152 | 6 | 45 | 91 | 22 |
+| 159 | 153 | 6 | 46 | 91 | 22 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -75,6 +75,7 @@
 | 542 | [01 Matrix](../Array/0542-01-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-08-22 |
 | 554 | [Brick Wall](../Array/0554-brick-wall/README.md) | Medium | Solved | 4 | cpp | 2026-10-21 |
 | 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Medium | Solved | 1 | cpp | 2025-10-14 |
+| 605 | [Can Place Flowers](../Array/0605-can-place-flowers/README.md) | Easy | Solved | 3 | cpp | 2026-12-30 |
 | 630 | [Course Schedule III](../Array/0630-course-schedule-iii/README.md) | Hard | Solved | 1 | cpp | 2026-10-19 |
 | 704 | [Binary Search](../Array/0704-binary-search/README.md) | Easy | Solved | 5 | cpp | 2025-12-06 |
 | 733 | [Flood Fill](../Array/0733-flood-fill/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |

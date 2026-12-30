@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2227988310,
+  "synced_through": 2228094113,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -6273,6 +6273,26 @@
       },
       "submissions": [
         {"id":2227981774,"status":"Accepted","lang":"cpp","timestamp":1798617252,"runtime":"6 ms","memory":"17.6 MB"}
+      ]
+    },
+    "can-place-flowers": {
+      "id": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0605-can-place-flowers",
+      "first_attempt_at": 1798627423,
+      "last_attempt_at": 1798627802,
+      "solved_at": 1798627802,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228094113,"status":"Accepted","lang":"cpp","timestamp":1798627802,"runtime":"1 ms","memory":"24.2 MB"}
+      },
+      "submissions": [
+        {"id":2228090470,"status":"Wrong Answer","lang":"cpp","timestamp":1798627423,"runtime":null,"memory":null},
+        {"id":2228091816,"status":"Runtime Error","lang":"cpp","timestamp":1798627562,"runtime":null,"memory":null},
+        {"id":2228094113,"status":"Accepted","lang":"cpp","timestamp":1798627802,"runtime":"1 ms","memory":"24.2 MB"}
       ]
     }
   }

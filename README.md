@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 335 | 326 | 9 | 126 | 166 | 34 | 2026-12-30 |
+| 336 | 327 | 9 | 127 | 166 | 34 | 2026-12-30 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 158 | 152 | 6 | 45 | 91 | 22 |
+| [Array](Array/README.md) | 159 | 153 | 6 | 46 | 91 | 22 |
 | [Database](Database/README.md) | 51 | 51 | 0 | 33 | 17 | 1 |
 | [Hash Table](Hash-Table/README.md) | 23 | 23 | 0 | 9 | 9 | 5 |
 | [Math](Math/README.md) | 20 | 18 | 2 | 10 | 10 | 0 |
@@ -45,6 +45,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-30 | [605. Can Place Flowers](Array/0605-can-place-flowers/README.md) | Accepted | cpp |
+| 2026-12-30 | [605. Can Place Flowers](Array/0605-can-place-flowers/README.md) | Runtime Error | cpp |
+| 2026-12-30 | [605. Can Place Flowers](Array/0605-can-place-flowers/README.md) | Wrong Answer | cpp |
 | 2026-12-30 | [26. Remove Duplicates from Sorted Array](Array/0026-remove-duplicates-from-sorted-array/README.md) | Accepted | cpp |
 | 2026-12-30 | [2053. Kth Distinct String in an Array](Array/2053-kth-distinct-string-in-an-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [27. Remove Element](Array/0027-remove-element/README.md) | Accepted | cpp |
@@ -57,15 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-28 | [436. Find Right Interval](Array/0436-find-right-interval/README.md) | Accepted | cpp |
 | 2026-12-28 | [34. Find First and Last Position of Element in Sorted Array](Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Accepted | cpp |
 | 2026-12-28 | [34. Find First and Last Position of Element in Sorted Array](Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Restrictions Failed | cpp |
-| 2026-12-28 | [1351. Count Negative Numbers in a Sorted Matrix](Array/1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Accepted | cpp |
-| 2026-12-27 | [1768. Merge Strings Alternately](Two-Pointers/1768-merge-strings-alternately/README.md) | Accepted | cpp |
-| 2026-12-27 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 27 | 59 |
+| 2026-12 | 28 | 62 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
 | 2026-09 | 26 | 32 |
@@ -240,6 +240,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 595 | [Big Countries](Database/0595-big-countries/README.md) | [Database](Database/README.md) | Easy | Solved | 5 | 2026-10-22 | 2026-10-22 |
 | 596 | [Classes With at Least 5 Students](Database/0596-classes-with-at-least-5-students/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-29 | 2026-10-29 |
 | 602 | [Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-11-04 | 2026-11-04 |
+| 605 | [Can Place Flowers](Array/0605-can-place-flowers/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-12-30 | 2026-12-30 |
 | 610 | [Triangle Judgement](Database/0610-triangle-judgement/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-31 | 2026-10-31 |
 | 619 | [Biggest Single Number](Database/0619-biggest-single-number/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-29 | 2026-10-29 |
 | 620 | [Not Boring Movies](Database/0620-not-boring-movies/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-10-24 | 2026-10-24 |
