@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 340 | 331 | 9 | 129 | 168 | 34 | 2026-12-31 |
+| 341 | 332 | 9 | 130 | 168 | 34 | 2027-01-01 |
 
 ## Topics
 
@@ -21,9 +21,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | [Stack](Stack/README.md) | 8 | 8 | 0 | 5 | 3 | 0 |
 | [Depth-First Search](Depth-First-Search/README.md) | 6 | 6 | 0 | 0 | 6 | 0 |
 | [Shell](Shell/README.md) | 4 | 4 | 0 | 2 | 2 | 0 |
+| [Binary Search](Binary-Search/README.md) | 2 | 2 | 0 | 1 | 1 | 0 |
 | [Dynamic Programming](Dynamic-Programming/README.md) | 2 | 2 | 0 | 0 | 0 | 2 |
 | [Graph Theory](Graph-Theory/README.md) | 2 | 2 | 0 | 1 | 1 | 0 |
-| [Binary Search](Binary-Search/README.md) | 1 | 1 | 0 | 0 | 1 | 0 |
 | [Bit Manipulation](Bit-Manipulation/README.md) | 1 | 1 | 0 | 1 | 0 | 0 |
 | [Other](Other/README.md) | 1 | 1 | 0 | 1 | 0 | 0 |
 
@@ -45,6 +45,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-01 | [169. Majority Element](Array/0169-majority-element/README.md) | Accepted | cpp |
+| 2027-01-01 | [278. First Bad Version](Binary-Search/0278-first-bad-version/README.md) | Accepted | cpp |
 | 2026-12-31 | [80. Remove Duplicates from Sorted Array II](Array/0080-remove-duplicates-from-sorted-array-ii/README.md) | Accepted | cpp |
 | 2026-12-31 | [345. Reverse Vowels of a String](Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | Accepted | cpp |
 | 2026-12-31 | [345. Reverse Vowels of a String](Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | Accepted | cpp |
@@ -58,13 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-29 | [27. Remove Element](Array/0027-remove-element/README.md) | Accepted | cpp |
 | 2026-12-29 | [1431. Kids With the Greatest Number of Candies](Array/1431-kids-with-the-greatest-number-of-candies/README.md) | Accepted | cpp |
 | 2026-12-28 | [577. Employee Bonus](Database/0577-employee-bonus/README.md) | Accepted | mysql |
-| 2026-12-28 | [1661. Average Time of Process per Machine](Database/1661-average-time-of-process-per-machine/README.md) | Accepted | mysql |
-| 2026-12-28 | [620. Not Boring Movies](Database/0620-not-boring-movies/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
+| 2027-01 | 1 | 2 |
 | 2026-12 | 32 | 67 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
@@ -172,7 +173,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 155 | [Min Stack](Stack/0155-min-stack/README.md) | [Stack](Stack/README.md) | Medium | Solved | 4 | 2026-07-18 | 2026-07-18 |
 | 160 | [Intersection of Two Linked Lists](Hash-Table/0160-intersection-of-two-linked-lists/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2025-09-08 | 2025-09-08 |
 | 162 | [Find Peak Element](Array/0162-find-peak-element/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-02-14 | 2026-02-14 |
-| 169 | [Majority Element](Array/0169-majority-element/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-10-06 | 2025-10-06 |
+| 169 | [Majority Element](Array/0169-majority-element/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-10-06 | 2025-10-06 |
 | 173 | [Binary Search Tree Iterator](Stack/0173-binary-search-tree-iterator/README.md) | [Stack](Stack/README.md) | Medium | Solved | 1 | 2026-06-12 | 2026-06-12 |
 | 175 | [Combine Two Tables](Database/0175-combine-two-tables/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-15 | 2026-11-15 |
 | 176 | [Second Highest Salary](Database/0176-second-highest-salary/README.md) | [Database](Database/README.md) | Medium | Solved | 2 | 2026-11-05 | 2026-11-05 |
@@ -208,6 +209,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 240 | [Search a 2D Matrix II](Array/0240-search-a-2d-matrix-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-07 | 2026-06-07 |
 | 242 | [Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-06-15 | 2026-06-15 |
 | 268 | [Missing Number](Array/0268-missing-number/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-09-25 | 2025-09-25 |
+| 278 | [First Bad Version](Binary-Search/0278-first-bad-version/README.md) | [Binary Search](Binary-Search/README.md) | Easy | Solved | 1 | 2027-01-01 | 2027-01-01 |
 | 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-09-23 | 2025-09-23 |
 | 297 | [Serialize and Deserialize Binary Tree](String/0297-serialize-and-deserialize-binary-tree/README.md) | [String](String/README.md) | Hard | Solved | 1 | 2026-01-27 | 2026-01-27 |
 | 301 | [Remove Invalid Parentheses](String/0301-remove-invalid-parentheses/README.md) | [String](String/README.md) | Hard | Solved | 1 | 2026-10-07 | 2026-10-07 |

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2228909815,
+  "synced_through": 2229311298,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -553,13 +553,14 @@
       "topic": "Array",
       "dir": "Array/0169-majority-element",
       "first_attempt_at": 1759758413,
-      "last_attempt_at": 1759758413,
+      "last_attempt_at": 1798790341,
       "solved_at": 1759758413,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1793165452,"status":"Accepted","lang":"cpp","timestamp":1759758413,"runtime":"0 ms","memory":"28.2 MB"}
+        "cpp": {"file":"solution.cpp","id":2229311298,"status":"Accepted","lang":"cpp","timestamp":1798790341,"runtime":"0 ms","memory":"42 MB"}
       },
       "submissions": [
-        {"id":1793165452,"status":"Accepted","lang":"cpp","timestamp":1759758413,"runtime":"0 ms","memory":"28.2 MB"}
+        {"id":1793165452,"status":"Accepted","lang":"cpp","timestamp":1759758413,"runtime":"0 ms","memory":"28.2 MB"},
+        {"id":2229311298,"status":"Accepted","lang":"cpp","timestamp":1798790341,"runtime":"0 ms","memory":"42 MB"}
       ]
     },
     "maximum-subarray": {
@@ -6366,6 +6367,24 @@
       },
       "submissions": [
         {"id":2228909815,"status":"Accepted","lang":"cpp","timestamp":1798724846,"runtime":"13 ms","memory":"19.5 MB"}
+      ]
+    },
+    "first-bad-version": {
+      "id": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "difficulty": "Easy",
+      "tags": ["Binary Search","Interactive"],
+      "topic": "Binary Search",
+      "dir": "Binary-Search/0278-first-bad-version",
+      "first_attempt_at": 1798789946,
+      "last_attempt_at": 1798789946,
+      "solved_at": 1798789946,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2229308087,"status":"Accepted","lang":"cpp","timestamp":1798789946,"runtime":"0 ms","memory":"8.1 MB"}
+      },
+      "submissions": [
+        {"id":2229308087,"status":"Accepted","lang":"cpp","timestamp":1798789946,"runtime":"0 ms","memory":"8.1 MB"}
       ]
     }
   }

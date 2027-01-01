@@ -52,7 +52,7 @@
 | 152 | [Maximum Product Subarray](../Array/0152-maximum-product-subarray/README.md) | Medium | Solved | 1 | cpp | 2026-01-21 |
 | 153 | [Find Minimum in Rotated Sorted Array](../Array/0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Solved | 2 | cpp | 2026-02-13 |
 | 162 | [Find Peak Element](../Array/0162-find-peak-element/README.md) | Medium | Solved | 2 | cpp | 2026-02-14 |
-| 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 1 | cpp | 2025-10-06 |
+| 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 2 | cpp | 2025-10-06 |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Medium | Solved | 2 | cpp | 2025-09-23 |
 | 200 | [Number of Islands](../Array/0200-number-of-islands/README.md) | Medium | Solved | 1 | cpp | 2026-08-24 |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Medium | Solved | 9 | cpp | 2026-07-16 |

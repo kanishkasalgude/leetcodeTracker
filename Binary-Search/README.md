@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 0 | 0 | 1 | 0 |
+| 2 | 2 | 0 | 1 | 1 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 222 | [Count Complete Tree Nodes](../Binary-Search/0222-count-complete-tree-nodes/README.md) | Medium | Solved | 1 | cpp | 2026-01-25 |
+| 278 | [First Bad Version](../Binary-Search/0278-first-bad-version/README.md) | Easy | Solved | 1 | cpp | 2027-01-01 |
 
 ## Also tagged Binary Search
 
