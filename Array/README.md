@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 159 | 153 | 6 | 46 | 91 | 22 |
+| 160 | 154 | 6 | 46 | 92 | 22 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -35,6 +35,7 @@
 | 74 | [Search a 2D Matrix](../Array/0074-search-a-2d-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-06-07 |
 | 75 | [Sort Colors](../Array/0075-sort-colors/README.md) | Medium | Solved | 1 | cpp | 2025-10-06 |
 | 78 | [Subsets](../Array/0078-subsets/README.md) | Medium | Solved | 2 | cpp | 2026-07-16 |
+| 80 | [Remove Duplicates from Sorted Array II](../Array/0080-remove-duplicates-from-sorted-array-ii/README.md) | Medium | Solved | 1 | cpp | 2026-12-31 |
 | 81 | [Search in Rotated Sorted Array II](../Array/0081-search-in-rotated-sorted-array-ii/README.md) | Medium | Solved | 3 | cpp | 2026-02-13 |
 | 84 | [Largest Rectangle in Histogram](../Array/0084-largest-rectangle-in-histogram/README.md) | Hard | Solved | 1 | cpp | 2026-07-27 |
 | 85 | [Maximal Rectangle](../Array/0085-maximal-rectangle/README.md) | Hard | Solved | 1 | cpp | 2026-07-31 |

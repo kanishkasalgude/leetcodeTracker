@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 20 | 0 | 7 | 9 | 4 |
+| 21 | 21 | 0 | 7 | 10 | 4 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | 20 | [Valid Parentheses](../String/0020-valid-parentheses/README.md) | Easy | Solved | 7 | cpp | 2026-01-15 |
 | 22 | [Generate Parentheses](../String/0022-generate-parentheses/README.md) | Medium | Solved | 2 | cpp | 2026-09-01 |
 | 115 | [Distinct Subsequences](../String/0115-distinct-subsequences/README.md) | Hard | Solved | 1 | cpp | 2026-09-06 |
+| 131 | [Palindrome Partitioning](../String/0131-palindrome-partitioning/README.md) | Medium | Solved | 1 | cpp | 2026-12-30 |
 | 297 | [Serialize and Deserialize Binary Tree](../String/0297-serialize-and-deserialize-binary-tree/README.md) | Hard | Solved | 1 | java | 2026-01-27 |
 | 301 | [Remove Invalid Parentheses](../String/0301-remove-invalid-parentheses/README.md) | Hard | Solved | 1 | cpp | 2026-10-07 |
 | 402 | [Remove K Digits](../String/0402-remove-k-digits/README.md) | Medium | Solved | 5 | cpp | 2026-07-27 |
@@ -45,6 +46,7 @@ Filed under their main topic, but they use this one too.
 | 151 | [Reverse Words in a String](../Two-Pointers/0151-reverse-words-in-a-string/README.md) | Two Pointers | Medium | Solved |
 | 205 | [Isomorphic Strings](../Hash-Table/0205-isomorphic-strings/README.md) | Hash Table | Easy | Solved |
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Hash Table | Easy | Solved |
+| 345 | [Reverse Vowels of a String](../Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | Two Pointers | Easy | Solved |
 | 389 | [Find the Difference](../Hash-Table/0389-find-the-difference/README.md) | Hash Table | Easy | Solved |
 | 424 | [Longest Repeating Character Replacement](../Hash-Table/0424-longest-repeating-character-replacement/README.md) | Hash Table | Medium | Solved |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Hash Table | Medium | Solved |

@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 0 | 0 | 1 | 0 |
+| 2 | 2 | 0 | 1 | 1 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1557 | [Minimum Number of Vertices to Reach All Nodes](../Graph-Theory/1557-minimum-number-of-vertices-to-reach-all-nodes/README.md) | Medium | Solved | 1 | python | 2026-10-17 |
+| 1791 | [Find Center of Star Graph](../Graph-Theory/1791-find-center-of-star-graph/README.md) | Easy | Solved | 1 | cpp | 2026-12-31 |
 
 ## Also tagged Graph Theory
 

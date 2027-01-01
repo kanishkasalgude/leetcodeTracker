@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2228094113,
+  "synced_through": 2228909815,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -6293,6 +6293,79 @@
         {"id":2228090470,"status":"Wrong Answer","lang":"cpp","timestamp":1798627423,"runtime":null,"memory":null},
         {"id":2228091816,"status":"Runtime Error","lang":"cpp","timestamp":1798627562,"runtime":null,"memory":null},
         {"id":2228094113,"status":"Accepted","lang":"cpp","timestamp":1798627802,"runtime":"1 ms","memory":"24.2 MB"}
+      ]
+    },
+    "palindrome-partitioning": {
+      "id": "131",
+      "title": "Palindrome Partitioning",
+      "slug": "palindrome-partitioning",
+      "difficulty": "Medium",
+      "tags": ["String","Dynamic Programming","Backtracking"],
+      "topic": "String",
+      "dir": "String/0131-palindrome-partitioning",
+      "first_attempt_at": 1798629980,
+      "last_attempt_at": 1798629980,
+      "solved_at": 1798629980,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228114109,"status":"Accepted","lang":"cpp","timestamp":1798629980,"runtime":"78 ms","memory":"61.5 MB"}
+      },
+      "submissions": [
+        {"id":2228114109,"status":"Accepted","lang":"cpp","timestamp":1798629980,"runtime":"78 ms","memory":"61.5 MB"}
+      ]
+    },
+    "find-center-of-star-graph": {
+      "id": "1791",
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "difficulty": "Easy",
+      "tags": ["Graph Theory"],
+      "topic": "Graph Theory",
+      "dir": "Graph-Theory/1791-find-center-of-star-graph",
+      "first_attempt_at": 1798722095,
+      "last_attempt_at": 1798722095,
+      "solved_at": 1798722095,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228884743,"status":"Accepted","lang":"cpp","timestamp":1798722095,"runtime":"0 ms","memory":"99.1 MB"}
+      },
+      "submissions": [
+        {"id":2228884743,"status":"Accepted","lang":"cpp","timestamp":1798722095,"runtime":"0 ms","memory":"99.1 MB"}
+      ]
+    },
+    "reverse-vowels-of-a-string": {
+      "id": "345",
+      "title": "Reverse Vowels of a String",
+      "slug": "reverse-vowels-of-a-string",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0345-reverse-vowels-of-a-string",
+      "first_attempt_at": 1798722718,
+      "last_attempt_at": 1798723438,
+      "solved_at": 1798722718,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228896732,"status":"Accepted","lang":"cpp","timestamp":1798723438,"runtime":"1 ms","memory":"10.1 MB"}
+      },
+      "submissions": [
+        {"id":2228890198,"status":"Accepted","lang":"cpp","timestamp":1798722718,"runtime":null,"memory":null},
+        {"id":2228896732,"status":"Accepted","lang":"cpp","timestamp":1798723438,"runtime":"1 ms","memory":"10.1 MB"}
+      ]
+    },
+    "remove-duplicates-from-sorted-array-ii": {
+      "id": "80",
+      "title": "Remove Duplicates from Sorted Array II",
+      "slug": "remove-duplicates-from-sorted-array-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0080-remove-duplicates-from-sorted-array-ii",
+      "first_attempt_at": 1798724846,
+      "last_attempt_at": 1798724846,
+      "solved_at": 1798724846,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228909815,"status":"Accepted","lang":"cpp","timestamp":1798724846,"runtime":"13 ms","memory":"19.5 MB"}
+      },
+      "submissions": [
+        {"id":2228909815,"status":"Accepted","lang":"cpp","timestamp":1798724846,"runtime":"13 ms","memory":"19.5 MB"}
       ]
     }
   }
