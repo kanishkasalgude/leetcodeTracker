@@ -45,6 +45,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-01 | [151. Reverse Words in a String](Two-Pointers/0151-reverse-words-in-a-string/README.md) | Accepted | cpp |
 | 2027-01-01 | [169. Majority Element](Array/0169-majority-element/README.md) | Accepted | cpp |
 | 2027-01-01 | [278. First Bad Version](Binary-Search/0278-first-bad-version/README.md) | Accepted | cpp |
 | 2026-12-31 | [80. Remove Duplicates from Sorted Array II](Array/0080-remove-duplicates-from-sorted-array-ii/README.md) | Accepted | cpp |
@@ -59,13 +60,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-30 | [2053. Kth Distinct String in an Array](Array/2053-kth-distinct-string-in-an-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [27. Remove Element](Array/0027-remove-element/README.md) | Accepted | cpp |
 | 2026-12-29 | [1431. Kids With the Greatest Number of Candies](Array/1431-kids-with-the-greatest-number-of-candies/README.md) | Accepted | cpp |
-| 2026-12-28 | [577. Employee Bonus](Database/0577-employee-bonus/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2027-01 | 1 | 2 |
+| 2027-01 | 1 | 3 |
 | 2026-12 | 32 | 67 |
 | 2026-11 | 59 | 85 |
 | 2026-10 | 49 | 75 |
@@ -167,7 +167,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 145 | [Binary Tree Postorder Traversal](Stack/0145-binary-tree-postorder-traversal/README.md) | [Stack](Stack/README.md) | Easy | Solved | 3 | 2026-01-12 | 2026-01-12 |
 | 146 | [LRU Cache](Hash-Table/0146-lru-cache/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-08-07 | 2026-08-07 |
 | 148 | [Sort List](Linked-List/0148-sort-list/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 1 | 2025-09-06 | 2025-09-06 |
-| 151 | [Reverse Words in a String](Two-Pointers/0151-reverse-words-in-a-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Medium | Solved | 1 | 2026-06-15 | 2026-06-15 |
+| 151 | [Reverse Words in a String](Two-Pointers/0151-reverse-words-in-a-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Medium | Solved | 2 | 2026-06-15 | 2026-06-15 |
 | 152 | [Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-01-21 | 2026-01-21 |
 | 153 | [Find Minimum in Rotated Sorted Array](Array/0153-find-minimum-in-rotated-sorted-array/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-02-13 | 2026-02-13 |
 | 155 | [Min Stack](Stack/0155-min-stack/README.md) | [Stack](Stack/README.md) | Medium | Solved | 4 | 2026-07-18 | 2026-07-18 |

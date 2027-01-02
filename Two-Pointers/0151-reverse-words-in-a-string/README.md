@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 1 | 2026-06-15 | 2026-06-15 |
+| Medium | Solved | 2 | 2026-06-15 | 2026-06-15 |
 
 **Topics:** Two Pointers, String
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 0 ms | 10.2 MB | 2026-06-15 |
+| [cpp](solution.cpp) | Accepted | 0 ms | 10.1 MB | 2027-01-01 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2027-01-01 | Accepted | cpp | 0 ms | 10.1 MB |
 | 2026-06-15 | Accepted | cpp | 0 ms | 10.2 MB |
 
 ## Problem
